@@ -1,0 +1,32 @@
+0.95 | CHU
+0.93 | ORAN
+0.97 | LABORATOIRE D'ANATOMIEPATHOLOGIQUE
+0.95 | Dr KADRI Amine
+0.95 | BlocA1.2residenceRAHMOUNI LesAures(a cote CAPAGOVISAFrance)USTO-ORAN
+0.99 | Tel:040453139/0560629696
+0.99 | Mail:kadridiagnostic@gmail.com
+0.96 | COMPTERENDU HISTO-PATHOLOGIQUEN°:1261.6B
+0.96 | Patient(e):AMMOURFARIDA 43ans
+0.96 | Hopital/service:EHS UMC OUED TLELAT/ ORAN
+0.95 | Medecin traitant : DR
+0.97 | Reception le22/6/2026
+0.99 | date compte rendu le 27/6/2026
+0.98 | Renseignements cliniques:
+0.98 | Lesionosteolytiqueepiohysometaphysairecondylienne femoraleexterne
+0.99 | Microscopie:
+0.99 | Plusieursfragmentsmesurantentre5mmet8mm.
+0.99 | Microscopie:
+0.98 | cartilagineuse bien differenciée faite de lobules de substances chondroides englobant des logettes de taille differentes
+0.97 | comportant des cellules chondrocytaires presentant des atypies nucléaires moderee avec binucléation.
+0.95 | Chromatine nucleaire densifiee vesiculeuses avecnombreuses mitoses d'environ 5/10 champs (X40).
+0.98 | Presence de zones d'ilots isogeniques avec zones de resorption osseuse focale.
+0.99 | Conclusion:
+0.97 | Aspect histologique d'un chondrosarcome conventionnel bien differencie de bas grade.
+0.94 | Tumeurgrade 1 selon la classification O'Neal et Ackerman / OMs 2020.
+0.98 | Bien confraternellement
+0.97 | DKADRI.A
+0.87 | ADRI Amine
+0.98 | NATOMO-PATHCLOGISTE
+0.81 | Dr.
+0.83 | AN.
+1.00 | 1/1

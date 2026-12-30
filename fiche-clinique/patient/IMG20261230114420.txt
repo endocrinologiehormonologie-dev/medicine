@@ -1,0 +1,32 @@
+0.92 | AMOUR FARIDA 43 ANS
+0.97 | PAT02
+0.94 | Sexe: F Date de naissance:-
+0.92 | 1/2
+0.91 | FRPROP AXDPFSO Axial
+0.98 | ALI
+0.91 | AMOUR FARIDA 43ANSFSE:SagittaI T10
+0.74 | S:7.6(c0i)
+0.94 | Ex:Apr 21 2026:R: 52.1 (coi)
+0.87 | Im:17
+0.89 | Im.14
+0.95 | DFOV13.9cm
+0.98 | DFOV13.9cm
+0.99 | RAS
+0.96 | A
+0.93 | P
+0.98 | FRPROP
+0.98 | 4.0/3.5mm/4.0sp
+0.93 | 4.5/4.0mm/4.5sp
+1.00 | W=1442L=725
+0.94 | Dist.1:43.3mm(2D)
+0.98 | PRS
+0.94 | Dist.2:38.1.mm(2D)W=3256L=1638
+0.92 | FSE:Sagittal T1..O Sagittal
+0.98 | SAR
+0.92 | AMOURFARIDA 43ANSFSESagitalT1O
+0.88 | R: 61.0 (coi)
+0.91 | ExApr 212026:R.52.1 (col)
+0.88 | Im:16
+0.78 | Im:14
+0.97 | DFOV13.9cm
+0.94 | DFOV13.9cm

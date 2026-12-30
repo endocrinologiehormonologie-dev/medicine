@@ -1,0 +1,59 @@
+0.80 | Ranportd'analysehematologiqu
+0.91 | ID echant.
+0.97 | ERIENNEDEMOCRATIQUEETPOPULAIRE
+0.99 | Mode
+0.85 | IWIAYA DE CHLEF
+0.97 | IDpatient
+0.96 | Heuredelanalyse:04-11-202600
+0.91 | ResuItat Unite.P.H FRERES KHELLIF-CHORFA
+0.99 | Parametre
+0.92 | 6.61.
+0.86 | 10^9
+0.98 | WBC
+0.99 | 4.46
+0.82 | 10^1
+0.98 | RBC
+0.91 | gdLEDELABORATOIRE
+0.99 | 12.5
+1.00 | HGB
+1.00 | 42.9
+0.97 | %
+1.00 | HCT
+1.00 | 96.1
+0.94 | fL
+0.95 | MCV
+0.88 | 28 0
+0.95 | pg
+0.99 | MCH
+1.00 | 291
+0.84 | g/L
+0.99 | MCHC
+0.99 | 0.135
+0.95 | PRENOM...
+0.99 | RDW-CV
+1.00 | 44.8
+0.92 | fL
+0.99 | RDW-SD
+1.00 | 269
+0.81 | 10^9
+0.99 | PLT
+1.00 | 10.5
+0.85 | fL
+0.98 | MPV
+1.00 | 16.0
+0.99 | PDW
+1.00 | 2.82
+0.97 | mL/L
+0.98 | PCT
+1.00 | 80
+0.81 | 10^9
+0.97 | P-LCC
+0.99 | P-LCR
+1.00 | 0.295
+0.58 | MA.MM
+0.97 | RH
+0.59 | 子4
+0.79 | bne
+0.59 | OlOM
+0.92 | CHLEF le:
+0.97 | Cachet du laboratoire

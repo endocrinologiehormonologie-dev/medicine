@@ -1,0 +1,10 @@
+0.87 | Alt
+0.82 | 目
+0.91 | Ctrl
+0.83 | 0
+0.99 | Ins
+0.99 | Del
+0.96 | (intel
+0.99 | inside
+0.98 | CORE7
+0.99 | CONCLUSIONRADIO-CLINIQUE

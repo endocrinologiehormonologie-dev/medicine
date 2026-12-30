@@ -1,0 +1,14 @@
+0.88 | Alt
+0.93 | 目
+0.89 | Ctrl
+0.98 | Ins
+0.99 | Del
+0.53 | 3
+0.94 | (intel)
+0.95 | inside
+0.88 | CORE17
+0.99 | EXAMENCLINIQUE
+1.00 | Abdomen:
+0.98 | Examen Lympho - Ganglionnaire:
+0.99 | Examen Uro - Genital:
+1.00 | Autres:

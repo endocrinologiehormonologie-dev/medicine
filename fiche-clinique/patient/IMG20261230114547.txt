@@ -1,0 +1,74 @@
+0.62 | es
+0.81 | LLL
+0.71 | >m
+0.93 | CMS
+0.99 | AMOURFARIDA43
+0.97 | SOPREC Medical Center
+1.00 | 15148
+0.96 | Sex: -Birth date: -
+0.91 | Centre Medicalj
+0.81 | Sg7
+0.97 | Nom etPrenom:AMOURFarida
+0.97 | Age : 43 ans
+0.95 | Medecin traitant:Dr.DOUMA BOUTHIBAB
+0.98 | Dated'Examen:22/04/2026
+0.98 | TDMTHORACO-ABDOMINO-PELVIENNE
+0.97 | Motif :lesion osteolytique femorale inferieure.
+0.96 | scanner avec systeme de reduction de dose de rayons.
+0.99 | Resultats:
+0.92 | 0.984:11.258p
+0.91 | A l'etage thoracique:
+0.72 | OPM
+0.99 | P190
+0.96 | .L'etude du mediastin ne met pas en evidence d'adenomegalie ou de masse mediastinale.
+0.98 | L'étude du parenchyme pulmonaire ne met pas en évidence de nodule suspect.
+0.97 | Absence d'épanchement liquidien pleural ou pericardique.
+0.96 | Axes vasculaires libres.
+0.98 | Arbre tracheo-bronchique libre.
+0.97 | Pas d'anomalies parietales.
+0.93 | A l'etage abdomino-pelvien:
+0.98 | Le foie est homogene, de taille normale et de contours réguliers.
+0.96 | Vésicule biliaire non distendue paroi fine, alithiasique
+0.98 | Les voies biliaires intra et extra hepatiques ne sont pas dilatees.
+0.99 | Le pancreas est homogene, presentant une taille et des contours normaux.
+0.97 | Rate homogene et de taille normale.
+0.98 | Surrenales de situation et de morphologie normale.
+0.74 | S87
+0.97 | Les reins sont de taille normale et de contours reguliers.
+0.98 | Les cavites renales ne sont pas dilatees.
+0.99 | Absence d'adenomegalie ou de masse profonde
+0.98 | La vessie presente une paroi fine et un contenu homogene.
+0.99 | Absence d'adenomegalie ou de masse pelvienne.
+0.91 | Tel:+21:
+0.99 | Absence de masse utero annexielle.
+0.97 | Absence d'ascite.
+0.98 | 10/
+0.93 | ·Absence de lésion osseuse.
+0.99 | bilaterales
+0.92 | →a confronter
+0.94 | aux donnees de la
+0.96 | NB: formations nodulaires
+1.00 | mammaires
+0.86 | 0.984:1.26p
+0.99 | mammographie/echo.
+0.98 | CONCLUSION :Examen TDM thoraco abdomino pelvienne objectivant :
+0.98 | Absence de condensation ou nodule pulmonaire.
+0.99 | Absence des adenopathies mediastinales ou syndrome de masse.
+0.98 | Absence de pleuresie.
+0.96 | Absence d'ascite ou collection profonde.
+0.98 | Absence de lesion suspecte : hepato-spleno-renale ou pancreatique.
+0.97 | Absence de lesion osseuse suspecte.
+0.94 | Dr. MERABET Med Nadjib
+0.98 | Confraternellement
+0.74 | Reent
+0.94 | DMERABET
+0.61 | ONUFR
+0.84 | Madecin Specialisf
+0.94 | Centre Medical
+0.92 | sapp:+213560 085 134
+0.79 | ieme@cms-algerie.com
+0.81 | Siege socialRuMartyrUARIDjiliumrouChf
+0.94 | Tel : +213 (027)71 87 69 /78 45 - 0560 08 51 34
+0.90 | E-mail:
+0.97 | imagor
+0.95 | Agrement n°: 340/MS/DGSSRH/DSSP/SDMP du 31 Aout 2023 modifie

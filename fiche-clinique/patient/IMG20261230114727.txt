@@ -1,0 +1,25 @@
+0.94 | ETABLISSEMENI
+0.91 | Medecin Chef : Professeur : A.D.MlDAS
+0.95 | PROPOSITION D'HOSPITALISATION
+0.54 | AmNOU.B
+0.99 | Nom
+0.92 | Prenom:..
+0.99 | Age
+1.00 | ans
+0.92 | Tel
+0.96 | Adresse :
+0.53 | op
+0.99 | Diagnostic
+0.63 | Seucw....
+0.56 | ....ma.........m
+0.99 | Indication
+0.99 | Observation : .
+0.99 | Urgent
+0.99 | Moyen
+1.00 | Normal
+0.76 | .10.d06
+0.99 | ervice
+0.96 | Oran, le
+0.97 | Le Chirurgien Orthopediste
+0.93 | om : ...
+0.92 | renom

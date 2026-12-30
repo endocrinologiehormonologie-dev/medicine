@@ -1,0 +1,30 @@
+0.87 | Alt
+0.97 | Alt
+0.87 | 目
+0.98 | Ctrl
+0.80 | 0
+0.98 | Ins
+0.99 | Del
+0.99 | NOM.
+0.97 | .NOMDEJEUNEFILLE:
+0.98 | PRENOM:.
+0.97 | DATEETLIEUDENAISSANCE:
+0.93 | ETAT CIVIL:Marie(e)
+0.99 | Celibataire
+0.98 | Divorce(e)
+0.99 | Veuf(ve)
+0.97 | Nombre d'enfants
+0.97 | PROFESSION...
+0.99 | ADRESSE:
+0.99 | TELEPHONEPERSONNEL:
+0.99 | TELEPHONEPROFESSIONNEL:
+0.93 | ORIENTE(E) PAR ..
+0.98 | MODE D'ENTREE:Consultation
+1.00 | Urgence
+0.99 | Transfert
+0.94 | DATE D'ENTREE:
+0.99 | DATEDESORTIE:
+0.99 | DIAGNOSTIC:
+0.99 | INTERNE
+0.99 | RESIDENT
+0.97 | ASSISTANT

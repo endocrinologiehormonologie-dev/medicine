@@ -1,0 +1,58 @@
+0.62 | LLL
+0.96 | MS
+0.99 | Centre
+0.94 | Age : 43 ans
+0.95 | Medecin traitant : [RequestedBy]
+0.97 | AUTOTA
+0.96 | Date d'Examen : 24/09/2026
+0.99 | Pro
+0.99 | MA
+0.93 | IRM DU GENOU ET DU FEMUR DROIT
+0.99 | ave
+0.98 | Voirr
+0.80 | Ruj
+0.96 | Motif : chondrosarcome du condyle femoral externe
+0.99 | PROTOCOLE:
+0.99 | par
+1.00 | Coupes sagittales en SE T1.
+0.98 | Ab
+0.99 | Coupes sagittales, axiales et coronales en DP Fat Sat.
+0.98 | Coupes sagittales DP FS 3D.
+0.99 | Examen fait sans injection de GADO.
+0.96 | Un DVD contenant l'ensemble de l'examen a été remis au patient
+0.99 | RESULTATS:
+0.96 | .Le processus tumoral metaphyso épiphysaire du condyle femoral externe :
+0.96 | o De contours nets polylobes mesure 47mm sur une hauteur 48mm sur 39mm de
+0.99 | grand axe antero posterieur ;
+0.99 | nner64
+0.97 | Entoure d'un fin lisere de sclerose, sans anomalie de signal du spongieux osseux
+0.99 | Microb
+0.97 | adjacent ;
+0.98 | ologieN
+0.98 | Amincissant les corticales inferieure et laterale, avec rupture corticale externe en
+0.98 | regard du trajet de la biopsie, et petites lyses de la corticale inferieure ;
+0.97 | En hyposignal T1 homogene, hypersignal T2 intense, hypersignal diffusons sans
+0.97 | restriction de l'ADC ;
+0.98 | Rehausse apres contraste sous forme arciforme et floconneuse ;
+0.98 | Absence d'extension intra articulaire ou aux parties molles ;
+0.98 | ·Aspect normal de signal de I'os spongieux et de la corticale du reste du femur ;
+0.98 | Par ailleurs :
+0.99 | MAM
+0.99 | GRA
+0.97 | base et la surface articulaire inferieure grade IlI ;
+0.97 | Graisse de Hoffa respectee.
+0.98 | Integrite des ligaments croises anterieur et posterieur.
+0.98 | Integrite des cartilages d'encroutement femoral, tibial et patellaire.
+0.92 | TDI
+0.97 | Respect des ligaments collateraux et des tendons rotulien et quadricipital.
+0.97 | Respect du tendon poplite et de la patte d'oie
+0.98 | Absence d'épanchement intra-articulaire.
+0.99 | /M
+0.96 | Absence de kyste poplité.
+0.97 | Pas de dysplasie de la gorge trochleenne.
+0.86 | Siege social RueMartyrNOUARIDjili ODrou Chf
+0.88 | Siege soc
+0.60 | C
+0.95 | Tel : +213 (027)71 87 69 /78 45 - 0560 08 51 34
+0.95 | Agrement n°: 340/MS/DGSSRH/DSSP/SDMP du 31 Aout 2023 modife
+0.90 | E-mail : cms @cms-algerie.com

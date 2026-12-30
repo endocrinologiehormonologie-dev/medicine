@@ -1,0 +1,7 @@
+.venv/
+google_drive/
+image-search/
+preview_*.png
+check_*.png
+fiche-clinique/preview_*.png
+fiche-clinique/check_*.png

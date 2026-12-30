@@ -1,0 +1,80 @@
+0.80 | OCHU
+0.96 | CENTRE HOSPITALIERET UNIVERSITAIRE D'ORAN
+0.96 | ORAN
+0.99 | RCP Onco-Sarcome
+1.00 | 07/09/2026
+0.96 | CENTREHOSPITALO-UNIVERSTAIREORAN
+0.94 | FICHE DU PATIENT
+0.99 | RCP1
+1.00 | 15
+0.96 | 43ans chlef
+0.95 | Tel:066760 6627
+0.98 | Nom/P:Amour Farida
+1.00 | Anatomopathologie
+0.99 | MedecinTraitant:PrBenfodda/DrSiata
+0.97 | Organe:femur distal
+0.98 | Dr Amouchas
+0.97 | Antecedents:RAS
+0.98 | Chirurgie OTR
+0.96 | Examen clinique:Patiente consciente cooperante en bon etat general
+0.92 | Pr Mejahed
+0.99 | PrBelaid
+0.96 | son genou droit en s'accentuant avec le temps depuis 5 ans environ
+0.96 | Dr Benfodda
+0.96 | Pas de deformation a I'examen clinique, pas de troubles vasculo-nerveux
+0.96 | Dr Ghaffour
+0.94 | Dr Laksari
+0.95 | Peau d'allure habituelle en regard.
+0.99 | Synthese:
+0.98 | Radio standard 20 /4 /2026 : lésion osteolytique au niveau du condyle externe du genou droit
+0.99 | Oncologie Medicale
+0.96 | Pr Bousahba.
+0.98 | IRM du genou droit 21 /04 /2026 : Lesion osteolytique tissulaire epiphyso-metaphysaire
+0.95 | Pr Yamouni
+0.98 | condylienne femorale externe discretement soufflante de forme ovalaire bien limite de contours
+0.98 | PrRabah
+0.97 | irreguliers par endroit ( versant antero-inferieur ) intra medullaire , excentrée, mesurant 43*38
+0.93 | Dr Lechar
+0.98 | mm sur hauteur de 45,5 mm Laminant la corticale osseuse et arrivant au niveau de I'os sous
+0.98 | chondral sans signe de franchissement de ce dernier , absence d'infiltration des parties molles
+1.00 | juxta articulaires
+0.96 | La lésion est évocatrice d’un chondrosarcome a cellules claires / chondroblastome
+0.99 | Radiotherapie
+0.96 | N.B : petite lésion osseuse focale metaphysaire tibiale interne mesurant 4.5mm ( non specifique )
+0.93 | Pr Lahmar
+0.94 | TDM TAP 22 / 04 / 2026 : TDM TAP sans particularités
+0.96 | Drkalaidji
+0.98 | N.B : formations nodulaires mammaires bilaterales a confronter aux donnees de la
+0.96 | Dr Ait Ehdaden
+1.00 | mammo/échographie
+0.95 | biopsie faite le 22/06/2026
+0.98 | Anapath 27/06/2026 Aspect histologique d'un chondrosarcome conventionnel bien différencie
+0.99 | de bas grade. Tumeur grade 1 selon classification o'neal et acherman / oms 2020.
+0.99 | Secretariat
+0.98 | Mme Hammadi Houaria
+0.99 | Proposition de la RCP : demande d'une Mammographie et Echo mammaire pour exploration des
+0.98 | Mme Bouterfa Meriem
+0.97 | nodules mammaires avant indication chirurgicale. Actualisation bilan d'extension TDM TAP.
+0.91 | Tél / Fax :
+1.00 | Signatures
+0.99 | Medecin traitant
+0.99 | Responsable de la RCP
+1.00 | 0021341405924
+0.99 | Omar Farouk
+0.99 | AR
+0.87 | Haitre
+0.89 | edigue
+1.00 | E-mail
+1.00 | rcponcosarcome@gmai
+0.70 | Girare
+0.95 | AN-
+0.92 | l.com
+0.99 | 4310/31
+0.67 | Nd'c
+0.78 | Drr.LEEGHAR.M
+0.77 | listeen
+0.65 | Meueernispee
+0.71 | SteaRe
+0.81 | Oncologelem
+0.65 | Ndordre8
+0.59 | ChU

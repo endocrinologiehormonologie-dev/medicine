@@ -1,0 +1,8 @@
+0.99 | SUITESOPERATOIRES
+0.94 | Operateurs
+1.00 | Aides:
+1.00 | Instrumen
+0.99 | Diagnosti
+0.97 | Inventior
+0.99 | Date de
+1.00 | 18

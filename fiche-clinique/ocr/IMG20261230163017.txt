@@ -1,0 +1,8 @@
+0.99 | EXAMENCLINIQUE
+1.00 | Abdome
+0.97 | Examen du reste de Iappareil locomoteur:
+0.99 | Examer
+0.99 | Examen des autres appareils:
+0.98 | Examen Cardio -Vasculaire
+0.99 | Exam
+0.97 | Examen Pleuro -Pulmonaire:

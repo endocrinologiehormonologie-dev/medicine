@@ -1,0 +1,69 @@
+0.77 | LIVIER
+0.99 | Centre Medi
+0.66 | ΛAI
+0.82 | LL
+0.97 | oir plu
+0.89 | CMS
+0.99 | REPUBLI
+0.95 | Centre Medical
+1.00 | ETABLISSSEMENT
+1.00 | SPECIALISEENUR
+0.98 | CHIRUGICALESDI
+0.95 | Nom et Prenom:AMMOUR Farida
+0.99 | MOHAMEDOUED
+0.95 | Age: 43ans
+0.95 | Date d'Examen: 10/09/2026
+0.96 | TDM THORACO-ABDOMINO-PELVIENNE
+0.53 | moy
+0.98 | Nom:
+0.99 | Prenom:
+0.99 | Date naissance
+0.98 | scanner avec systeme de reduction de dose de rayons.
+0.99 | Resultats:
+0.51 | PaG
+0.93 | ettes
+0.94 | eMa
+0.92 | A Petage thoracique:
+0.99 | rique
+0.97 | L'étude du parenchyme pulmonaire ne met pas en evidence de nodule suspect.
+0.96 | Absence d'epanchement liquidien pleural ou pericardique.
+0.97 | Axes vasculaires libres.
+0.96 | Arbre trachéo-bronchique libre.
+0.95 | Pas d'anomalies parietales.
+0.93 | A l'etage abdomino-pelvien:
+0.98 | ·Le foie est homogene, de taille normale et de contours reguliers.
+0.97 | Vesicule biliaire non distendue paroi fine, alithiasique
+0.98 | Les voies biliaires intra et extra hepatiques ne sont pas dilatees.
+0.98 | ANN
+0.99 | Le pancreas est homogene, presentant une taille et des contours normaux.
+0.98 | Rate homogene et de taille normale.
+0.98 | Surrenales de situation et de morphologie normale.
+0.98 | Les reins sont de taille normale et de contours reguliers.
+0.97 | -Les cavites renales ne sont pas dilatees.
+0.99 | GE
+0.97 | Absence d'adenomegalie ou de masse profonde
+0.98 | La vessie presente une paroi fine et un contenu homogene.
+0.98 | Absence d'adenomegalie ou de masse pelvienne.
+0.93 | MC
+0.96 | Absence de masse utero annexielle.
+0.97 | Absence d'ascite.
+0.95 | Absence de lésion osseuse.
+0.99 | CONCLUSION : Examen TDM thoraco abdomino pelvienne objectivant :
+1.00 | 04
+0.98 | Absence de condensation ou nodule pulmonaire.
+0.99 | Absence des adenopathies mediastinales ou syndrome de masse.
+0.98 | Absence de pleuresie.
+0.97 | Absence d’ascite ou collection profonde.
+0.98 | Absence de lesion suspecte : hepato-spleno-renale ou pancreatique.
+0.98 | Absence de lesion osseuse suspecte.
+0.99 | Confraternellement
+0.93 | Dr MEKDOUR-MA
+0.90 | E-mailimagerieacms-algerie.com
+0.93 | Centre Medical SOPREC
+0.93 | De:AMOURFarida (43ans)
+0.87 | Siege socialRueMartyrNOUARIDjlaliOumDrouChl
+0.94 | Siege social:Rue Marty
+0.96 | Tel : +213 (027)71 87 69 /78 45 - 0560 08 51 34
+0.91 | E-mail :cms@cms-algerie.com
+0.60 | C
+0.96 | Agrement n°:340/MS/DGSSRH/DSSP/SDMP du 31 Aout 2023 modifie

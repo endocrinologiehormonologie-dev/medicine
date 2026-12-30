@@ -1,0 +1,8 @@
+0.96 | Alt
+0.90 | Alt
+0.99 | EXAMENCLINIQUE
+0.95 | Examen de la Zone d'appel:
+1.00 | Inspection:
+0.99 | Exame
+0.98 | Palpation:
+0.99 | Exame

@@ -1,0 +1,38 @@
+0.99 | End
+1.00 | Enter
+0.88 | Alt
+0.94 | 目
+0.97 | Ctrl
+0.88 | 0
+0.99 | Ins
+0.98 | Del
+0.96 | (intel)
+0.99 | inside
+0.99 | EXAMENBIOLOGIQUE
+0.99 | Date:
+0.99 | Organisme:
+0.98 | Groupe sanguin rhésus:
+0.99 | Date
+1.00 | G.R.
+1.00 | G.B.
+0.99 | Hb.
+0.99 | Ht.
+0.99 | Plaquettes
+1.00 | TCK
+1.00 | TQ
+1.00 | TP
+1.00 | INR
+0.99 | Glycemie
+0.99 | Calcemie
+0.99 | Phosphoremie
+0.99 | Protidemie
+0.95 | Uree sg.
+0.97 | Creatine sg.
+0.99 | Acide urique
+0.98 | Ph.Alclines
+0.99 | Cholesterol
+1.00 | Triglycerides
+0.96 | Ionogramme sg:
+0.99 | -Sodium
+0.99 | -Potassium
+0.99 | -Chlore

@@ -1,0 +1,72 @@
+0.88 | TE:18.6/Er
+0.93 | EC.V125.0KHz
+0.86 | GEMFlexMedlur/FL:p
+0.88 | 01:28
+0.90 | 4.f/4.0mm/4.5sp
+0.90 | PRS
+1.00 | A
+0.90 | 289X224/.60NEX
+0.92 | StS/ACC/ED/TRF/FSD:S/Z312
+0.99 | IPL
+0.90 | FSE:Sagittal T1O Sagttal
+0.99 | SAR
+0.82 | Se:3
+0.75 | R:G0.6(co1)
+0.82 | lm.16
+0.91 | DFOV16.fcm
+0.97 | ET:2
+0.98 | FSE
+0.99 | FSE
+0.95 | TR:481
+0.95 | TE:186/E
+0.91 | GEMFiexMedlumFLp+b
+0.97 | 45/40mm/45sp
+0.96 | 0128
+0.90 | 4.6/4.0mm4.6sp
+0.88 | 289X224/60NEX
+0.94 | SES/ACC/ED/TRF/FSD:S/Z612
+0.99 | IPL
+0.99 | W=1055L=532
+0.97 | AMOURFARIDA43ANS
+0.90 | FSE:Sagttal T10 Sagttal
+0.99 | SAR
+0.95 | JR FARIDA 43ANSFSE:AxT1FSGADOOAxial
+0.83 | Se3
+0.87 | R:38.8 (co)
+0.84 | Im11
+0.90 | DFOV16.Ecm
+0.98 | Ex:Apr212026
+0.92 | Ex.Apr 21 2026: 1: 4.9 (coi)
+0.87 | Im.15
+0.99 | ET2
+0.95 | DFOV10.5cm
+0.99 | FSE
+0.92 | TR:481
+0.95 | TE:18.6/E
+0.87 | EC.1126.0kHz
+0.92 | GEMFlexMedium/FLp+b
+0.92 | 01:28
+0.95 | 4./4.0mm/4.6sp
+0.91 | 289X224/.60NEX
+0.91 | StS/ACC/ED/TRF/FSD:S/Z612
+0.96 | LP
+0.99 | RAS
+0.92 | FSE:Sagttal T1O Sagittal
+0.69 | Se3
+0.82 | R:21.1(col)
+0.72 | Im7
+0.87 | DFOV16.ccm
+0.67 | E
+0.99 | FSE
+0.99 | FSE
+0.91 | TR:481
+0.92 | TE.18.6/EF
+0.85 | EC.V126.0KHZ
+0.77 | GEM FlexMedumFL
+0.94 | 01:28
+0.90 | 4.f/4.0mm/4.6sp
+1.00 | 3.8/3.5mm/3.8sp
+0.90 | 289X224/.60NEX
+0.81 | SES/ACC/EDATRF/RSDS/Z612
+0.98 | PRS
+0.99 | W=1491L=749

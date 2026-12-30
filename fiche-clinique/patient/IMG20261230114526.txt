@@ -1,0 +1,32 @@
+0.90 | Centre Medical sOPREC
+0.96 | Examen N°:0926-51116
+0.94 | Nom:AMOUR Farida
+0.95 | Demandé le: 10/09/26 10:31
+0.92 | Ne（e)le:07/11/1982(43 ans)
+0.99 | 10/09/2610:31
+0.94 | Prelevele
+0.96 | Demande par:ServiceImagerie
+0.97 | 10/09/26 11:12
+0.97 | Validele
+0.98 | Categorie:
+0.99 | Imprimé le : 10/09/26 11:12
+0.97 | E-mail delaboratoire:laboratoire@cms-algerie.com
+0.96 | Resultat d'Analyses Medicales
+0.99 | BIOCHIMIE
+0.97 | Resultat
+1.00 | Normes
+0.98 | Anteriorites
+1.00 | de
+0.96 | Uree sanguine
+0.98 | 0.20 g/l
+1.00 | 0.10-0.50
+0.98 | 0.19 (22/04/26)
+0.94 | Creatininimie (PAP)
+0.99 | 5.43 mg/L
+0.99 | Femme:5.1-9.5
+0.98 | 5.59(22/04/26)
+0.97 | Technique utilisée : Colorimetrique enzymatique
+0.90 | mau'
+0.85 | aboratoireMedical
+0.79 | .no
+0.83 | lerle

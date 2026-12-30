@@ -1,0 +1,28 @@
+0.93 | AMOURFARIDA 43 ANS
+0.99 | PAT02
+0.94 | Sexe: F Date de naissamce:
+0.94 | 2/2
+0.81 | FSE Sagiltal T1 ..O Sagiltal
+0.87 | AMOUR FARIDA43ANSFSE:Sagittal T1..O Sagittal
+0.90 | R: 43.2 (col)
+0.85 | Im:12
+0.92 | ExApr 212026:R:38.8 (coi)
+0.98 | DFOV11.1cm
+0.90 | Im.11
+0.99 | DFOV11.1cm
+0.82 | PA
+0.99 | FSE
+0.99 | FSE
+1.00 | 4.5/4.0mm/4.5sp
+0.97 | 45/40mm/45sp
+1.00 | W=1055L=532
+0.96 | FSE:AxT1FSGADOOAxial
+0.71 | IPI
+0.99 | ALI
+0.92 | W-1055L-532
+0.89 | AMOUR FARIDA 43ANS:FSE:AxT1 FS GADOOAxial
+0.99 | S: 10.3 (coi)
+0.89 | Im:11
+0.92 | Ex:Apr 21 2026:1: 4.9 (col)
+0.99 | DFOV10.5cm
+0.78 | lm:15

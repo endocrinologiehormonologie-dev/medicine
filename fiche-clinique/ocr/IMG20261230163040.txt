@@ -1,0 +1,10 @@
+0.99 | Fn
+0.95 | Alt
+0.97 | Alt
+0.93 | 目
+0.97 | Ctrl
+0.99 | EXAMENRADIOLOGIQUE
+0.99 | Ecographie:
+0.97 | IRM/TDM:
+0.99 | Autres:
+1.00 | 12

@@ -1,0 +1,14 @@
+0.71 | Alt
+0.98 | End
+0.94 | 3
+0.83 | Ctrl
+0.93 | PgDn
+0.73 | Enlet
+0.78 | 0
+0.90 | Ins
+0.91 | Del
+0.73 | 茶
+0.88 | (inte)
+0.99 | EXAMENCLINIQUE
+0.96 | Examen Vasculaire:
+0.97 | Examen Neurologique:

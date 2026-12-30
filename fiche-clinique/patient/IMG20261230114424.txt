@@ -1,0 +1,24 @@
+0.84 | Av
+0.98 | CMS
+0.95 | Num. Ordre:
+0.96 | Date:Apr 212026
+0.86 | RIDA 43ANS FSE Sagittal T1O Sagiltal
+0.98 | SAR
+0.95 | AMOURFARIDA 43ANS
+0.87 | Apr 21 2026: R 52 1 (col)
+0.90 | Im.14
+0.96 | Ex:Apr 21 2026
+0.94 | DFOV139cm
+1.00 | Dans
+0.99 | Arth
+0.52 | ARS
+1.00 | 3
+0.99 | FSE
+0.99 | 4.5/4.0mm/4.5sp
+0.83 | nm(2D)
+0.92 | m.(2D) W =3256 L =1638
+0.92 | 13 ANSFSE: Sagittal T1..O Sagittal
+0.92 | Dist.3:453mm(2D）
+0.98 | SAR
+0.97 | AMOURFARIDA43ANS
+0.92 | 12026R:52.1(coi)

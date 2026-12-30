@@ -1,0 +1,121 @@
+{
+  "dossier": {
+    "numero": "",
+    "service_professeur": ""
+  },
+  "identite": {
+    "nom": "AMMOUR",
+    "nom_de_jeunefille": "",
+    "prenom": "FARIDA",
+    "sexe": "FÉMININ",
+    "age": "44 ans",
+    "date_de_naissance": "07/11/1982",
+    "date_et_lieu_de_naissance": "07/11/1982 à Chlef",
+    "chambre": "",
+    "lit": "",
+    "groupe_sanguin": "",
+    "etat_civil": "",
+    "nombre_d_enfants": "",
+    "profession": "",
+    "adresse": "",
+    "telephone_personnel": "0667 60 66 27",
+    "telephone_professionnel": "",
+    "oriente_par": "Dr SIATA (Chirurgie orthopédique, EHS UMC Oued Tlelat) / Pr BENFODDA",
+    "mode_d_entree": "",
+    "date_d_entree": "",
+    "date_de_sortie": "",
+    "interne": "",
+    "resident": "",
+    "assistant": ""
+  },
+  "diagnostic": "Chondrosarcome conventionnel bien différencié de bas grade (Grade I — O'Neal & Ackerman / OMS 2020) du condyle fémoral externe du genou droit.",
+  "motif_d_hospitalisation": "Tumeur osseuse du genou droit : douleurs du genou droit s'accentuant avec le temps depuis environ 5 ans. Lésion ostéolytique du condyle fémoral externe confirmée histologiquement : chondrosarcome conventionnel bien différencié de bas grade (biopsie du 22/06/2026). Prise en charge chirurgicale envisagée après complétion du bilan (proposition RCP du 07/09/2026).",
+  "antecedents": {
+    "personnels": "RAS (fiche RCP).",
+    "medicaux": "RAS",
+    "chirurgicaux": "RAS",
+    "obstetricaux": ""
+  },
+  "habitudes": {
+    "tabac": "",
+    "alcool": "",
+    "toxicomanie": "",
+    "autres": ""
+  },
+  "antecedents_familiaux": "",
+  "signes_fonctionnels": "Douleurs du genou droit, s'accentuant avec le temps depuis environ 5 ans.\nPas de déformation du membre. Absence de troubles vasculo-nerveux.",
+  "histoire_de_la_maladie": "• 20/04/2026 : radiographie standard du genou droit en charge → lésion ostéolytique du condyle externe du genou droit.\n• 21/04/2026 : IRM du genou droit → lésion ostéolytique tissulaire épiphyso-métaphysaire condylienne fémorale externe (43 × 38 mm sur une hauteur de 45,5 mm) — évoque un chondrosarcome à cellules claires / chondroblastome.\n• 22/04/2026 : TDM TAP → sans particularité (NB : formations nodulaires mammaires bilatérales à explorer).\n• 22/06/2026 : biopsie (compte rendu anapath du 27/06/2026) → chondrosarcome conventionnel bien différencié de bas grade, grade 1 selon O'Neal & Ackerman / OMS 2020.\n• 07/09/2026 : RCP Onco-Sarcome CHU Oran → mammographie / écho mammaire avant indication chirurgicale + actualisation du bilan d'extension (TDM TAP).\n• 15–16/09/2026 : cytologie mammaire → adénofibromes mammaires bilatéraux, absence de signe de malignité.\n• 10/09/2026 : TDM TAP de contrôle → absence de lésion secondaire. IRM genou + fémur droit (24/09/2026) → rupture corticale externe en regard du trajet de biopsie, absence de skip metastasis.\n• 04–05/11/2026 : NFS, ECBU, sérologies virales, écho-doppler des membres inférieurs → normales / négatifs.",
+  "examen_clinique": {
+    "etat_general": "Patiente consciente, coopérante, en bon état général.",
+    "zone_d_appel_inspection": "Genou droit : pas de déformation à l'examen clinique ; peau d'allure habituelle en regard.",
+    "zone_d_appel_palpation": "",
+    "zone_d_appel_autre": "",
+    "examen_vasculaire": "Absence de troubles vasculo-nerveux.\nÉcho-doppler vasculaire des membres inférieurs (04/11/2026) : pas de thrombose veineuse profonde récente ou séquellaire, pas de lésion artérielle des membres inférieurs.",
+    "examen_neurologique": "Absence de troubles vasculo-nerveux (fiche RCP).",
+    "abdomen": "",
+    "reste_appareil_locomoteur": "",
+    "examen_cardio_vasculaire": "",
+    "examen_pleuro_pulmonaire": "",
+    "examen_autres_appareils": "Seins : formations nodulaires bilatérales explorées — cytologie du 16/09/2026 : adénofibromes mammaires bilatéraux, absence de signe de malignité.",
+    "examen_lympho_ganglionnaire": "",
+    "examen_uro_genital": "",
+    "autres": ""
+  },
+  "resume_clinique": {
+    "date": "07/09/2026 (RCP Onco-Sarcome)",
+    "texte": "Patiente âgée de 44 ans, sans antécédents (RAS), suivie pour douleurs du genou droit évoluant depuis environ 5 ans, s'accentuant progressivement.\n\nBilan initial : radiographie standard (20/04/2026) et IRM (21/04/2026) objectivant une lésion ostéolytique tissulaire épiphyso-métaphysaire du condyle fémoral externe du genou droit (43 × 38 mm sur hauteur 45,5 mm), laminant la corticale sans franchissement de l'os sous-chondral, sans infiltration des parties molles.\n\nBiopsie du 22/06/2026 (anapath 27/06/2026) : chondrosarcome conventionnel bien différencié de bas grade — grade 1 selon la classification O'Neal & Ackerman / OMS 2020.\n\nRCP Onco-Sarcome du 07/09/2026 : exploration des nodules mammaires (mammographie / échographie) avant indication chirurgicale + actualisation du bilan d'extension.\n\nComplément du bilan : cytologie mammaire → adénofibromes bilatéraux bénins (16/09/2026) ; TDM TAP (10/09/2026) → absence de lésion secondaire ; IRM genou + fémur droit (24/09/2026) → processus compatible avec un chondrosarcome de bas grade, rupture corticale externe en regard du trajet de la biopsie, absence de skip metastasis.\n\nIndication chirurgicale retenue après complétion du bilan. Biologie et doppler (04–05/11/2026) sans anomalie.\n\n(Fiche établie d'après les documents fournis : comptes rendus d'anatomopathologie, RCP du 07/09/2026, imagerie et analyses de laboratoire.)"
+  },
+  "biologie": {
+    "date": "04/11/2026 (NFS) / 10/09/2026 (biochimie) / 05/11/2026 (ECBU)",
+    "organisme": "Laboratoire Frères Khelif — Chorfa (Chlef) / CMS SOPREC (Chlef) / PolyClinique ZÉBOUDJA",
+    "groupe_sanguin_rhesus": "",
+    "gr": "4,46 ×10¹²/L",
+    "gb": "6,61 ×10⁹/L",
+    "hb": "12,5 g/dL",
+    "ht": "42,9 %",
+    "plaquettes": "269 ×10⁹/L",
+    "nfs_remorque": "MCV 96,1 fL — MCH 28,0 pg — MCHC 291 g/L — RDW-CV 13,5 % — RDW-SD 44,8 fL (NFS du 04/11/2026).",
+    "tck": "", "tq": "", "tp": "", "inr": "",
+    "glycemie": "", "calcemie": "", "phosphoremie": "", "protidemie": "",
+    "uree_sg": "0,20 g/L (N : 0,10–0,50) — 10/09/2026",
+    "creatinine_sg": "5,43 mg/L (femme : 5,1–9,5) — 10/09/2026",
+    "acide_urique": "", "ph_alcalines": "",
+    "cholesterol": "", "triglycerides": "",
+    "sodium": "", "potassium": "", "chlore": "",
+    "serologie_vih": "Négatif",
+    "serologie_vhb": "Négatif (HBs, HBc)",
+    "serologie_vhc": "Négatif",
+    "serologie_syphilis": "Négatif",
+    "serologie_note": "Sérologies virales (EPH Frères Khelif — Chorfa) : marqueurs négatifs.",
+    "afp": "", "cea": "", "ca_19_9": "", "nse": "", "ca_15_5": "", "ca_125": "",
+    "serologie_hydatique_hemagglutination": "",
+    "serologie_hydatique_immunofluorescence": "",
+    "serologie_hydatique_elisa": "",
+    "ecb": "ECBU (05/11/2026, Dr FELLAGUE CHEBRA) : urine limpide ; leucocytes rares < 10/μL ; hématies < 10/μL ; absence de levures, trichomonas, cylindres et cristaux ; culture négative — absence de leucocyturie et de bactériurie."
+  },
+  "radiographies_standards": "Genou droit en charge — 20/04/2026 (Cabinet Dr YOUCEF Samir) : lésion ostéolytique au niveau du condyle externe du genou droit.",
+  "radiologie": {
+    "echographie": "Repérage échographique des nodules mammaires, sonde linéaire haute fréquence 12 MHz (15/09/2026) : nodules bien limités, hypoéchogènes, bilobés, bosselés, non calcifiés.",
+    "irm_tdm": "• IRM genou droit — 21/04/2026 (CMS SOPREC, Dr MERABET) : lésion ostéolytique tissulaire épiphyso-métaphysaire condylienne fémorale externe, discrètement soufflante, ovalaire, excentrée (43 × 38 mm sur hauteur 45,5 mm), laminant la corticale et arrivant au niveau de l'os sous-chondral sans franchissement ; hyposignal T1 / hypersignal T2-DP, hypersignal diffusion ; prise de contraste périphérique et centrale par endroits ; absence d'œdème osseux franc et d'infiltration des parties molles ; lésion méniscale interne grade 1 et externe grade 2 ; hydarthrose de minime abondance. → lésion évoquant un chondrosarcome à cellules claires / chondroblastome.\n• TDM TAP — 22/04/2026 et 10/09/2026 (CMS SOPREC) : sans particularité / absence de lésion secondaire ; NB : formations nodulaires mammaires bilatérales (à confronter à la mammographie / échographie).\n• IRM genou + fémur droit — 24/09/2026 (CMS SOPREC) : processus tumoral métaphyso-épiphysaire du condyle fémoral externe, contours nets polylobés (47 mm × hauteur 48 mm × 39 mm), entouré d'un fin lisère de sclérose ; amincissement des corticales inférieure et latérale, rupture corticale externe en regard du trajet de la biopsie avec petites lyses corticales inférieures ; hyposignal T1 homogène, hypersignal T2 intense, hypersignal diffusion sans restriction de l'ADC, rehaussement arciforme et floconneux ; absence d'extension intra-articulaire ou aux parties molles ; signal normal du reste du fémur.",
+    "autres": "Écho-doppler vasculaire des membres inférieurs — 04/11/2026 (Dr DEKKICHE) : pas de thrombose veineuse profonde, pas de lésion artérielle des membres inférieurs."
+  },
+  "conclusion_radio_clinique": "Chondrosarcome conventionnel bien différencié de bas grade (grade I — O'Neal & Ackerman / OMS 2020) du condyle fémoral externe du genou droit, confirmé histologiquement (biopsie du 22/06/2026).\n\nRupture corticale externe localisée en regard du trajet de la biopsie avec infiltration des parties molles sus-jacentes (IRM du 24/09/2026).\n\nBilan d'extension négatif : absence de lésion secondaire viscérale, ganglionnaire ou osseuse (TDM TAP du 10/09/2026) ; absence de skip metastasis.\n\nNodules mammaires bilatéraux bénins : adénofibromes (cytologie du 16/09/2026).",
+  "synthese": {
+    "diagnostic": "Chondrosarcome conventionnel bien différencié de bas grade (Grade I — O'Neal & Ackerman / OMS 2020) du condyle fémoral externe du genou droit.",
+    "traitement": "Traitement chirurgical programmé (RCP du 07/09/2026), après exploration des nodules mammaires (réalisée : adénofibromes bénins) et actualisation du bilan d'extension (réalisée : sans lésion secondaire).",
+    "but": "",
+    "methodes": ""
+  },
+  "chirurgie": {
+    "indications": "Indication chirurgicale retenue en RCP Onco-Sarcome du 07/09/2026, après complétion du bilan (exploration mammaire + bilan d'extension actualisé).",
+    "conduite": ""
+  },
+  "suites_operatoires": {
+    "operateur": "",
+    "aides": "",
+    "instrumentiste": "",
+    "diagnostic": "",
+    "inventaire": "",
+    "date": ""
+  }
+}

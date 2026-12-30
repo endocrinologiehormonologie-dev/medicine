@@ -1,0 +1,24 @@
+0.98 | Fn
+0.86 | Alt
+0.91 | Alt
+0.96 | 目
+0.91 | Ctrl
+0.99 | EXAMENBIOLOGIQUE
+0.98 | Radiographies St
+0.99 | Serologie:
+0.99 | -VIH
+0.99 | -VHB
+0.99 | -VHC
+0.98 | -Syphilis
+0.98 | Marqueurs tumoraux
+0.99 | -AFP
+0.99 | -CEA
+0.97 | -CA 19.9
+1.00 | -NSE
+0.95 | -CA 15.5
+1.00 | -CA125
+0.98 | Serologie hydatique:
+0.96 | -Hemaglutination
+0.99 | -Immunofluorescence
+0.99 | -ELISA
+1.00 | ECB

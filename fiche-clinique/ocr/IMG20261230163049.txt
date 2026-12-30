@@ -1,0 +1,6 @@
+0.75 | 茶
+0.90 | (intel)
+0.93 | Inside
+0.89 | COREI7
+0.99 | METHODES
+1.00 | 15

@@ -1,0 +1,69 @@
+0.93 | CMS
+0.96 | SOPRECMedical Center
+0.92 | Centre Medical
+0.98 | AMOUR
+0.98 | PAT02
+0.98 | Sexe:F
+0.92 | Nom et Prenom : AMOUR Faridla
+0.98 | FRPROP:AX
+0.93 | Medecin traitant :Dr.YOUCEF SAMOUR
+0.98 | Age : 43 ans
+0.95 | Date d'Examen:21/04/2026
+0.81 | S:7.6(coi)
+0.92 | IRM DU GENOU DROIT
+0.87 | Im:17
+0.95 | Motif : lesion condylienne femorale.
+0.96 | DFOV13.9cm
+1.00 | PROTOCOLE:
+0.99 | Coupes sagittales en SE T1.
+0.95 | Coupes sagittales, axiales et coronales en DP Fat Sat.
+0.96 | Coupes sagittales DP FS 3D.
+0.96 | Examen fait sans et avec injection de GADO.
+1.00 | Coupes axiales diffusions.
+0.90 | Un DVD contenant I'ensemble de l'examen a eteremis au patient
+0.99 | RESULTATS:
+0.99 | RAS
+0.98 | En hyposignal T1/ Hypersignal T2 et Dp, hypersignal diffusion.
+0.96 | Prise de contraste peripherique et centrale par endroit, entoure par une fine bande en
+0.97 | hyposignal Ti/Dp (interrompue par endroit).
+0.98 | Laminant la corticale osseuse et arrivant au niveau de l'os sous chondral, sans signe
+0.99 | franchissement de ses derniers.
+0.97 | Absence d'edeme osseux franc.
+0.99 | Absence d'infiltration des parties molles juxta-articulaires.
+0.99 | Absence d'epaississement synovial ou prise de contraste.
+0.99 | FRPROP
+0.97 | Ailleurs :
+0.98 | Fissuration longitudinale horizontale en hypersignal DP inscrite au depend la corne posterieure de
+0.99 | menisque externe, sans communication avec les facettes articulaires.
+0.97 | Lesion focale en hypersignal DP inscrite au depend la corne posterieure de menisque externe, sans
+0.99 | 4.0/3.5mm/4.0s
+0.98 | communication avec les facettes articulaires.
+0.99 | W=1442L=725
+0.96 | Graisse deHoffarespectee.
+0.87 | FSE Sagitlal T
+0.98 | Integrite des ligaments croises anterieur et posterieur.
+0.97 | Integrite des cartilages d'encroutement femoral, tibial et patellaire.
+0.85 | R610(coi)
+0.98 | Respect des ligaments collateraux et des tendons rotulien et quadricipital.
+0.91 | lm16
+0.98 | DFOV139cm
+0.96 | Respect du tendon poplite et de la patte d'oie
+0.99 | Absence d'autre anomalie du spongieux osseux.
+0.97 | Absence de kyste poplite.
+0.98 | Pas de dysplasie de la gorge trochleenne.
+0.97 |  Absence d'anomalie de signal des parties molles para articulaires.
+0.99 | AU TOTAL : Examen IRM du genou droit :
+0.98 | Ailleurs :
+0.98 | -Lesion meniscale interne grade 1 et externe grade 2.
+1.00 | -Hydarthrose de minime abondance.
+0.88 | Dr. MERABET Med Nadiji
+0.95 | Medecin Spe
+0.97 | Confraternellement
+0.98 | DrMERABET-MN
+0.99 | FSE
+0.87 | Siege socialRueMartyrNOUARIDjilaliOumDrouChl
+0.92 | Tel : +213 (027)71 87 69/78 45 - 0560 08 5134
+0.94 | E-mail:cms @cms-algerie.com
+0.96 | Agrement n° : 340/MS/DGSRH/DSSP/SDMP du 31 Aout 2023 modife
+0.96 | 45/40mm/45sp
+0.99 | W=1055L=532

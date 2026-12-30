@@ -1,0 +1,109 @@
+{
+  "titre": "DOSSIER MEDICAL",
+  "etablissement": "ETABLISSEMENT HOSPITALIER UNIVERSITAIRE D'ORAN",
+  "sigle": "EHU",
+  "service": "SERVICE DE CHIRURGIE ORTHOPEDIQUE ET TRAUMATOLOGIQUE",
+  "champs": {
+    "dossier_numero": "",
+    "service_professeur": "",
+    "identite": {
+      "nom": "",
+      "nom_de_jeunefille": "",
+      "prenom": "",
+      "sexe": "",
+      "age": "",
+      "date_de_naissance": "",
+      "date_et_lieu_de_naissance": "",
+      "chambre": "",
+      "lit": "",
+      "groupe_sanguin": "",
+      "etat_civil": "",
+      "nombre_d_enfants": "",
+      "profession": "",
+      "adresse": "",
+      "telephone_personnel": "",
+      "telephone_professionnel": "",
+      "oriente_par": "",
+      "mode_d_entree": "",
+      "date_d_entree": "",
+      "date_de_sortie": "",
+      "interne": "",
+      "resident": "",
+      "assistant": ""
+    },
+    "diagnostic": "",
+    "motif_d_hospitalisation": "",
+    "antecedents": {
+      "personnels": "",
+      "medicaux": "",
+      "chirurgicaux": "",
+      "obstetricaux": ""
+    },
+    "habitudes": {
+      "tabac": "",
+      "alcool": "",
+      "toxicomanie": "",
+      "autres": ""
+    },
+    "antecedents_familiaux": "",
+    "signes_fonctionnels": "",
+    "histoire_de_la_maladie": "",
+    "examen_clinique": {
+      "zone_d_appel_inspection": "",
+      "zone_d_appel_palpation": "",
+      "zone_d_appel_autre": "",
+      "examen_vasculaire": "",
+      "examen_neurologique": "",
+      "abdomen": "",
+      "reste_appareil_locomoteur": "",
+      "examen_cardio_vasculaire": "",
+      "examen_pleuro_pulmonaire": "",
+      "examen_lympho_ganglionnaire": "",
+      "examen_uro_genital": "",
+      "autres": ""
+    },
+    "resume_clinique": {
+      "date": "",
+      "texte": ""
+    },
+    "examen_biologique": {
+      "date": "",
+      "organisme": "",
+      "groupe_sanguin_rhesus": "",
+      "date_bio": "",
+      "gr": "", "gb": "", "hb": "", "ht": "", "plaquettes": "",
+      "tck": "", "tq": "", "tp": "", "inr": "",
+      "glycemie": "", "calcemie": "", "phosphoremie": "", "protidemie": "",
+      "uree_sg": "", "creatinine_sg": "", "acide_urique": "", "ph_alcalines": "",
+      "cholesterol": "", "triglycerides": "",
+      "sodium": "", "potassium": "", "chlore": "",
+      "serologie_vih": "", "serologie_vhb": "", "serologie_vhc": "", "serologie_syphilis": "",
+      "afp": "", "cea": "", "ca_19_9": "", "nse": "", "ca_15_5": "", "ca_125": "",
+      "serologie_hydatique_hemagglutination": "",
+      "serologie_hydatique_immunofluorescence": "",
+      "serologie_hydatique_elisa": "",
+      "ecb": ""
+    },
+    "radiographies_standards": "",
+    "examen_radiologique": {
+      "ecographie": "",
+      "irm_tdm": "",
+      "autres": ""
+    },
+    "conclusion_radio_clinique": "",
+    "diagnostic_final": "",
+    "traitement": "",
+    "but": "",
+    "methodes": "",
+    "indications": "",
+    "conduite_de_l_intervention": "",
+    "suites_operatoires": {
+      "operateur": "",
+      "aides": "",
+      "instrumentiste": "",
+      "diagnostic": "",
+      "inventaire": "",
+      "date": ""
+    }
+  }
+}

@@ -1,0 +1,5 @@
+1.00 | Diagnostic:
+0.99 | Traitement:
+0.99 | But:
+0.99 | Methodes:
+1.00 | 14

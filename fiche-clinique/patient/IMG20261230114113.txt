@@ -1,0 +1,31 @@
+0.98 | ENDOVASCULAIRE
+0.98 | ECHODOPPLERVASCULAIRE
+0.96 | Medecine vasculaire
+0.97 | Telephone secretariat : 05.42.78.57.04
+0.99 | DrDEKKICHE
+0.95 | cite BENSOUNA a cote HOPITAL
+0.99 | SEURSBEDJ
+0.91 | Examen réalise le 04 nov.2026
+0.98 | ECHO-DOPPLERVASCULAIRE
+1.00 | (45 ans)
+0.95 | Mme AMOUR Farrida
+0.98 | Indication :
+0.99 | RESULTAT:
+0.95 | Veine cave inferieure libre,bien compressible et de flux sans anomalie
+0.98 | Veines iliaques droite et gauche permeables en doppler couleur, de flux bien modulé en
+0.97 | doppler pulse
+0.94 | A droite comme a gauche
+0.95 | Veines fémorale commune et femorale superficielle permeables, a parois fines,
+0.97 | compressibles, sans reflux. Veine poplitée permeable, compressible, a parois fines, sans
+0.99 | reflux.
+0.97 | Versant arteriel
+0.99 | Aortepermeable17mm
+0.96 | A droite comme a gauche
+0.97 | Arteres iliaque commune et externe permeables,sans lesion hemodynamique.
+0.98 | Pas de stenose du trepied femoral.
+0.93 | Pas de stenose a l'origine de la femorale profonde
+0.96 | Artere femorale superficielle poplitee infiltres permeable
+0.98 | Arteres tibiale anterieure et tibiale posterieure permeables avec des flux tri phasique
+0.99 | CONCLUSION:
+0.98 | Pas de thrombose veineuse profonde recente ou semi recente ou sequelles de thrombose
+0.97 | Pas de lesion des arteres des membres inferieurs

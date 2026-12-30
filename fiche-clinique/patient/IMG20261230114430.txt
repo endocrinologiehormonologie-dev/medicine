@@ -1,0 +1,17 @@
+0.93 | 4 5/4.0mm/4.5sp
+0.91 | mm(2D)
+0.98 | IPL
+0.92 | Dist.3:45.3mm (2D).
+0.92 | mm(2D)W=3256L=1638
+0.97 | SAR
+0.98 | AMOURFARIDA43ANS
+0.88 | 43ANS:FSESagillalT1O Sagittal
+0.99 | ExApr212026
+0.85 | 212026R.521(C0l)
+0.89 | Im14
+0.94 | DFOV139cm
+0.81 | PRS
+0.91 | PRS
+0.99 | FSE
+1.00 | 4.5/4.0mm/4.5sp
+0.99 | W=1055L=532

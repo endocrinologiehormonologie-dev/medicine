@@ -1,0 +1,45 @@
+0.98 | LABORATOIRED'ANATOMIEPATHOLOGIQUE
+0.92 | Dr KADRI Amine
+0.92 | BlocA1.2residenceRAHMouNI LesAures(acoteCAPAGOVISAFrance)
+0.99 | USTO-ORAN
+0.98 | Tel:040 453139/0560629696
+0.99 | Mail:kadridiagnostic@gmail.com
+0.99 | COMPTERENDUHISTO-PATHOLOGIQUE
+0.94 | N°:0863.9C
+0.98 | Patiente:AMMOURFARIDA43ans
+0.95 | Hopital/service:EHSUMCOUEDTLELAT/ORAN
+0.97 | Medecintraitant:DRSIATA/CHIRURGIENOTR
+0.96 | date compterendu le16/9/2026
+0.98 | Receptionle15/9/2026
+0.96 | Nature duprelevement:CYTOLOGIE
+0.98 | Renseignements cliniques:
+0.97 | ATCD:Chondrosarcome encoursd'exploration.
+0.99 | Nodules mammaires.
+0.96 | Apres reperage échographique avec sonde lineaire haute frequence 12 MHz.
+0.99 | non calcifie.
+0.80 | DILANS
+0.97 | 02 passags effectues/02 etalements.
+0.97 | 2) Ponction d'un nodule du sein gauche du quadrant infero-externe mesurant 13 x 17 mm bien limite hypoechogene bilobe
+0.98 | bossele non calcifie.
+0.98 | 02 passags effectues/02 etalements.
+0.99 | BACTERIO
+0.93 | 3) Ponction d'un nodule_du sein gauche a I'union des quadrants internes mesurant 22 x 17 x 13 mm_bien limite
+0.95 | hypoechogene bilobe bossele non calcifié.
+0.99 | 02 passags effectués/02 etalements.
+0.99 | Microscopie:
+0.93 | DES URINES
+0.99 | L'étude cytologique des 04 étalements effectués montre un fond myxoide renfermant des amas de cellules épitheliales
+0.99 | BIOCHIMIE
+0.96 | groupées en nids d'abeille a extremités etirées.
+0.98 | Les elements cellulaires sont ovalaires discretement irreguliers comportant une chromatine fine avec cytoplasme abondant
+0.97 | claires mal limite.
+0.97 | Presence de quelques cellules fibroblastiques fusiformes regulieres.
+0.99 | Conclusion:
+0.93 | ANAPAIH
+0.97 | Aspectcytologique d'adenofibromes mammaires bilateraux.
+0.96 | Absence de signe de malignité.
+0.99 | Bien confraternellement
+0.95 | DKADRI.A
+0.79 | ADRIAmine
+0.68 | Dr.
+0.96 | ANATOMO-PATHOLOGISTE

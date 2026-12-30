@@ -1,0 +1,9 @@
+0.94 | 目
+0.93 | Ctrl
+0.82 | Alt
+0.75 | 3
+0.96 | (intel)
+0.94 | inside
+0.89 | COREI7
+1.00 | Indications:
+0.95 | Conduite de l'intervention:

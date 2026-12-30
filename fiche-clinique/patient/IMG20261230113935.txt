@@ -1,0 +1,50 @@
+0.97 | ICALES
+0.99 | Dr FELLAGUE CHEBRA Amin
+0.97 | NID :2026115-00316
+0.97 | Patient (e) : AMMOUR FARIDA
+0.99 | Ne (e) le : 7-11-1982 Age : 44 ans
+0.97 | Carte d'identite N:
+0.98 | Prelevement du :05/11/2026 09:22:29
+0.93 | Edite le : 07/11/2026
+0.97 | Compte Rendu d'Analyses Medicales
+1.00 | Microbiologie
+0.99 | Unite
+1.00 | Normes
+0.99 | Anteriorite
+0.99 | Resultats
+0.99 | Examens demandes
+0.99 | Examen cytobacteriologique des urines (ECBU)
+0.97 | Examen macroscopique
+1.00 | Limpide
+1.00 | Aspect...
+0.99 | Examen microscopique
+1.00 | Rares
+0.94 | leuco/μL.
+0.99 | <10
+0.97 | Cellules epitheliales.
+0.93 | 1
+0.97 | hematies/μL <10
+0.99 | Leucocytes...
+0.98 | 0
+0.91 | Hematies...
+1.00 | Absence
+0.94 | Levures....
+1.00 | Absence
+0.98 | Trichomonas vaginalis.
+1.00 | Absence
+0.96 | Cylindres.. .
+0.99 | Absence
+0.97 | Cristaux.
+0.98 | Negative
+0.99 | Culture
+1.00 | Absence de bacteries
+0.96 | Germe.
+1.00 | uropathogenes
+0.99 | Conclusion
+0.98 | Absence de leucocyturie et
+1.00 | de bacteriurie.
+0.74 | Mes
+0.95 | Dr.FELLAGUE CHEBRA.A
+0.99 | Agrement:
+0.93 | 042/09-10-22
+0.98 | Tel:028.59.22.51

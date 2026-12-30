@@ -1,0 +1,9 @@
+0.98 | Ins
+0.99 | Del
+0.72 | 茶
+0.93 | (intel)
+0.99 | inside
+0.89 | COREI7
+0.96 | EXAMEN CLINIQUE
+0.97 | Radiographies Standards:
+1.00 | 11
