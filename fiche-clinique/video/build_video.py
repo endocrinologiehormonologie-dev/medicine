@@ -188,6 +188,9 @@ def render_scene(seg, meta, dur, idx, total, fps, out):
     if scene in ("split", "imaging", "steps"):
         kb = load_kb(img_paths[0])
         kb2 = load_kb(img_paths[1]) if scene == "imaging" and len(img_paths) > 1 else None
+        kb_list = None
+        if scene == "steps" and len(img_paths) == len(seg["bullets"]):
+            kb_list = [load_kb(p) for p in img_paths]
     elif scene == "title":
         kb = load_kb(img_paths[0])
     elif scene == "timeline":
@@ -302,15 +305,30 @@ def render_scene(seg, meta, dur, idx, total, fps, out):
             blend_region(frame, title_np, 0, 0, gain=a)
 
         elif scene in ("split", "imaging", "steps"):
-            m = kb_contain(kb, ease(min(1, t / speak_frac)), z0, z1,
-                           bx[2] - bx[0], bx[3] - bx[1])
-            paste_media(frame, m, media_mask, bx[0], bx[1])
+            if kb_list is not None:
+                # per-step image swap with crossfade + local Ken Burns
+                per = speak_frac / nb
+                bi = min(nb - 1, int(t / per))
+                local = (t - bi * per) / per
+                mz0, mz1 = 1.03, 1.12
+                cur = kb_contain(kb_list[bi], ease(local), mz0, mz1,
+                                 bx[2] - bx[0], bx[3] - bx[1]).astype(np.float32)
+                if bi > 0 and local < 0.14:
+                    prev = kb_contain(kb_list[bi - 1], 1.0, mz0, mz1,
+                                      bx[2] - bx[0], bx[3] - bx[1]).astype(np.float32)
+                    a = local / 0.14
+                    cur = prev * (1 - a) + cur * a
+                paste_media(frame, cur.astype(np.uint8), media_mask, bx[0], bx[1])
+            else:
+                m = kb_contain(kb, ease(min(1, t / speak_frac)), z0, z1,
+                               bx[2] - bx[0], bx[3] - bx[1])
+                paste_media(frame, m, media_mask, bx[0], bx[1])
             if kb2 is not None and ix is not None:
                 m2 = kb_contain(kb2, ease(min(1, t / speak_frac)), 1.0, 1.10,
                                 ix[2] - ix[0], ix[3] - ix[1])
                 mask2 = corner_mask(ix[2] - ix[0], ix[3] - ix[1], 12)
                 paste_media(frame, m2, mask2, ix[0], ix[1])
-            # bullets reveal
+            # bullets reveal (slide-in from right)
             per = speak_frac / nb
             yb = ty
             for bi, (bimg, bh) in enumerate(bullets_np):
@@ -318,7 +336,8 @@ def render_scene(seg, meta, dur, idx, total, fps, out):
                 pr = float(np.clip((t - st) / max(0.12, per * 0.55), 0, 1))
                 if pr <= 0:
                     break
-                blend_region(frame, bimg, cx0, yb, gain=pr)
+                xo = int((1 - pr) * 46)
+                blend_region(frame, bimg, cx0 + xo, yb, gain=pr)
                 yb += bh
 
         elif scene == "timeline":

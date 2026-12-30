@@ -26,10 +26,10 @@
         "Sans antécédents personnels ni familiaux (RAS)",
         "Douleurs du genou droit, progressives depuis ≈ 5 ans",
         "Aucune déformation du membre, aucun trouble vasculo-nerveux",
-        "Adressée à l'EHU d'Oran — Pr BENFODDA / Dr SIATA"
+        "Prise en charge au service de chirurgie orthopédique de l'EHU d'Oran"
       ],
-      "images": ["assets/pptx/img_bloc.jpg"],
-      "text": "Madame Ammour Farida, née le sept novembre mil neuf cent quatre-vingt-deux, originaire de Chlef, sans antécédents personnels ni familiaux, est prise en charge au service de chirurgie orthopédique et traumatologique de l'Établissement Hospitalier Universitaire d'Oran, équipe du professeur Benfodda et du docteur Siata, pour des douleurs du genou droit qui s'accentuent progressivement depuis environ cinq ans, sans déformation du membre et sans aucun trouble vasculo-nerveux."
+      "images": ["assets/pptx/gen_anamnese.jpg"],
+      "text": "Madame Ammour Farida, née le sept novembre mil neuf cent quatre-vingt-deux, originaire de Chlef, sans antécédents personnels ni familiaux, est prise en charge au service de chirurgie orthopédique et traumatologique de l'Établissement Hospitalier Universitaire d'Oran, pour des douleurs du genou droit qui s'accentuent progressivement depuis environ cinq ans, sans déformation du membre et sans aucun trouble vasculo-nerveux."
     },
     {
       "id": "s03",
@@ -71,13 +71,13 @@
       "chip": "04 · ANATOMOPATHOLOGIE",
       "bullets": [
         "Biopsie osseuse le 22/06/2026 — CR anapath du 27/06/2026 (N° 1261.6B)",
-        "Dr KADRI Amine — anatomopathologie (USTO)",
+        "Service d'anatomopathologie — examen histologique complet",
         "Cartilage lobulé, atypies légères, mitoses rares",
         "→ Chondrosarcome conventionnel bien différencié",
         "Grade 1 — O'Neal & Ackerman / OMS 2020 (ACT)"
       ],
-      "images": ["assets/pptx/img_histologie.jpg"],
-      "text": "La biopsie osseuse du vingt-deux juin, dont le compte rendu est rendu le vingt-sept juin par le docteur Kadri Amine, service d'anatomopathologie, conduit au diagnostic : chondrosarcome conventionnel bien différencié de bas grade, grade un selon la classification d'O'Neal et Ackerman, reprise par l'Organisation mondiale de la santé deux mille vingt. C'est la clé qui oriente toute la stratégie thérapeutique."
+      "images": ["assets/pptx/gen_histologie.jpg"],
+      "text": "La biopsie osseuse du vingt-deux juin, dont le compte rendu est rendu le vingt-sept juin par le service d'anatomopathologie, conduit au diagnostic : chondrosarcome conventionnel bien différencié de bas grade, grade un selon la classification d'O'Neal et Ackerman, reprise par l'Organisation mondiale de la santé deux mille vingt. C'est la clé qui oriente toute la stratégie thérapeutique."
     },
     {
       "id": "s06",
@@ -104,7 +104,7 @@
         "Rupture corticale externe localisée (IRM du 24/09)",
         "NFS, ECBU, sérologies virales, écho-doppler MI (04–05/11) : normaux",
         "Patiente opérable — groupe sanguin à confirmer",
-        "Candidat à un traitement conservateur à visée carcinologique"
+        "Résection en monobloc programmée, reconstruction prothétique"
       ],
       "images": ["assets/originals/radio_genou.jpg"],
       "text": "En conclusion : chondrosarcome conventionnel bien différencié de bas grade du condyle fémoral externe du genou droit, confirmé histologiquement, avec une rupture corticale externe localisée en regard du trajet de biopsie. Le bilan pré-opératoire du quatre et cinq novembre, comportant numération formule sanguine, examen cytobactériologique des urines, sérologies virales et écho-doppler des membres inférieurs, est sans anomalie : la patiente est opérable."
@@ -112,34 +112,42 @@
     {
       "id": "s08",
       "scene": "split",
-      "title": "Buts du traitement",
+      "title": "Buts du traitement — résection et reconstruction",
       "chip": "07 · STRATÉGIE",
       "bullets": [
-        "Exérèse carcinologique complète — prévenir récidive locale et dédifférenciation (5–10 %)",
-        "Conserver l'articulation du genou et la fonction du membre",
-        "Cartographie histologique fiable et marges saines",
-        "Stabilité mécanique immédiate par cimentage → appui précoce",
-        "Zéro dissémination : exérèse en monobloc du trajet de biopsie"
+        "Exérèse carcinologique complète en monobloc — marges saines",
+        "Prévenir récidive locale et dédifférenciation (5–10 % des récidives)",
+        "Emporter le trajet de biopsie et la corticale rompue",
+        "Reconstruction par prothèse massive : stabilité immédiate, appui précoce",
+        "Cartographie histologique fiable : examen extemporané"
       ],
-      "images": ["assets/pptx/ill_resection.jpg"],
-      "text": "L'objectif du traitement est triple. Premièrement, une exérèse carcinologique complète, pour prévenir toute récidive locale et la dédifférenciation, observée dans cinq à dix pour cent des récidives de grade un. Deuxièmement, la conservation de l'articulation du genou et de la fonction du membre, dans le cadre d'un traitement conservateur. Troisièmement, une stabilité mécanique immédiate par le cimentage, autorisant un appui précoce, tout en évitant toute dissémination tumorale par une exérèse en monobloc du trajet de biopsie."
+      "images": ["assets/pptx/gen_resection.jpg"],
+      "text": "L'objectif du traitement est triple. Premièrement, une exérèse carcinologique complète réalisée en monobloc, avec des marges saines, pour prévenir toute récidive locale et la dédifférenciation, observée dans cinq à dix pour cent des récidives de grade un. La résection emporte le trajet de biopsie et la corticale rompue. Deuxièmement, la reconstruction par prothèse massive modulaire du genou, qui assure une stabilité mécanique immédiate et autorise un appui précoce. Troisièmement, une cartographie histologique fiable grâce à l'examen extemporané des prélèvements médullaires."
     },
     {
       "id": "s09",
       "scene": "steps",
-      "title": "La méthode : curetage extensif adjuvé",
+      "title": "La méthode : résection en monobloc et prothèse massive",
       "chip": "08 · TECHNIQUE CHIRURGICALE",
       "bullets": [
         "1. Voie d'abord latérale du fémur distal — protection du nerf fibulaire commun",
         "2. Exérèse en monobloc du trajet de biopsie (cutané + cortical)",
-        "3. Fenêtre corticale large au condyle externe, au-dessus du LCL",
-        "4. Curetage à la cuillère + fraisage haute vitesse jusqu'à l'os sain saignant",
-        "5. Adjuvant local : phénol 5 % (3 min) + lavage abondant",
-        "6. Cimentation au PMMA sous contrôle fluoroscopique",
+        "3. Résection large en bloc : tumeur + condyle externe + marges saines",
+        "4. Contrôle des marges — prélèvements médullaires, examen extemporané",
+        "5. Préparation du fémur restant et du tibia (fraisage)",
+        "6. Prothèse massive modulaire à charnière rotative, cimentée au PMMA",
         "Ni chimiothérapie, ni radiothérapie — résistance démontrée (NCCN / ESMO)"
       ],
-      "images": ["assets/pptx/ill_curetage.jpg", "assets/pptx/ill_abord.jpg"],
-      "text": "La méthode retenue est le curetage extensif adjuvé. Par une voie d'abord latérale du fémur distal, avec protection du nerf fibulaire commun, le trajet de biopsie est emporté en monobloc avec sa fenêtre cutanée et corticale. Une fenêtre corticale large est réalisée au condyle externe, au-dessus de l'insertion du ligament collatéral latéral. Après curetage à la cuillère et fraisage haute vitesse jusqu'à l'os sain saignant, les parois sont adjuvées au phénol à cinq pour cent, puis la cavité est comblée au polymétacrylate de méthyle sous contrôle fluoroscopique. Ni chimiothérapie, ni radiothérapie : le chondrosarcome conventionnel y est résistant."
+      "images": [
+        "assets/pptx/gen_abord.jpg",
+        "assets/pptx/gen_monobloc.jpg",
+        "assets/pptx/ill_resection.jpg",
+        "assets/pptx/gen_marges.jpg",
+        "assets/pptx/gen_prep.jpg",
+        "assets/pptx/gen_prothese.jpg",
+        "assets/pptx/ill_ciment.jpg"
+      ],
+      "text": "La méthode retenue est la résection large en monobloc associée à une reconstruction par prothèse massive modulaire du genou. Par une voie d'abord latérale du fémur distal, avec protection du nerf fibulaire commun, le trajet de biopsie est emporté en monobloc avec sa fenêtre cutanée et corticale. La résection en bloc suit la cartographie IRM : tumeur, condyle externe et marges saines. Les prélèvements médullaires sont envoyés en examen extemporané. Après préparation du fémur restant et du tibia par fraisage, la prothèse massive modulaire à charnière rotative est cimentée au polymétacrylate de méthyle. Ni chimiothérapie, ni radiothérapie : le chondrosarcome conventionnel y est résistant."
     },
     {
       "id": "s10",
@@ -147,18 +155,18 @@
       "title": "Suites opératoires et surveillance",
       "chip": "09 · SURVEILLANCE",
       "bullets": [
-        "PMMA : effet exothermique cytotoxique + contrôle radiologique facilité",
-        "Antalgie, prophylaxie antithrombotique, rééducation précoce",
-        "Appui protégé puis complet selon le contrôle radiologique",
-        "Surveillance prolongée ≥ 10 ans — risque de récidive : 5–10 % (grade 1)",
-        "Variante si grade 2–3 / récidive : résection large + méga-prothèse modulaire"
+        "Rééducation précoce, appui protégé puis complet selon le contrôle radiologique",
+        "Antalgie, prophylaxie antithrombotique",
+        "Prothèse cimentée : stabilité immédiate, surveillance radiologique facilitée",
+        "Surveillance prolongée ≥ 10 ans — récidive : 5–10 % (grade 1)",
+        "Si récidive / dédifférenciation : re-biopsie puis résection complémentaire"
       ],
-      "images": ["assets/pptx/ill_ciment.jpg"],
-      "text": "Les suites comprennent une antalgie, une prophylaxie antithrombotique, une rééducation précoce et un appui protégé puis complet selon le contrôle radiologique. Le ciment offre un effet exothermique cytotoxique local et facilite la surveillance radiologique. La surveillance est prolongée au moins dix ans, en raison du risque de récidive locale estimé à cinq à dix pour cent pour les formes de grade un. Merci pour votre attention."
+      "images": ["assets/pptx/gen_reeduc.jpg"],
+      "text": "Les suites comprennent une antalgie, une prophylaxie antithrombotique, une rééducation précoce et un appui protégé puis complet selon le contrôle radiologique. La prothèse massive cimentée assure une stabilité immédiate et facilite la surveillance radiologique. La surveillance est prolongée au moins dix ans, en raison du risque de récidive locale estimé à cinq à dix pour cent pour les formes de grade un. Merci pour votre attention."
     }
   ],
   "endcard": {
     "title": "Merci de votre attention",
-    "lines": ["Dossier clinique : AMMOUR Farida — 44 ans", "Chondrosarcome du condyle fémoral externe droit — Grade I (OMS 2020)", "ÉHU d'Oran — Service de chirurgie orthopédique et traumatologique"]
+    "lines": ["Dossier clinique : AMMOUR Farida — 44 ans", "Résection en monobloc + reconstruction par prothèse massive du genou", "ÉHU d'Oran — Service de chirurgie orthopédique et traumatologique"]
   }
 }

@@ -117,8 +117,8 @@ table([
     ["Côté atteint", "Droit (genou droit, condyle fémoral externe)"],
     ["Service", "Chirurgie orthopédique et traumatologique, EHU Oran "
      "(proposition d'hospitalisation : médecin chef Pr A.D. Midas)"],
-    ["Médecins traitants", "Pr Benfodda / Dr Siata (chirurgie orthopédique) ; orientation depuis "
-     "l'EHS UMC Oued Tlelat (Dr Siata)"],
+    ["Médecins traitants", "Service de chirurgie orthopédique et traumatologique — EHU d'Oran ; "
+     "orientation depuis l'EHS UMC Oued Tlelat"],
     ["RCP", "RCP Onco-Sarcome du 07/09/2026, fiche patiente n° 1, Centre Hospitalo-Universitaire Oran"],
     ["Mode d'entrée", "Non précisé (Consultation / Urgence / Transfert) : à compléter"],
     ["Chambre, lit", "À compléter"],
@@ -137,9 +137,9 @@ B("La fiche ne dispose pas d'observation écrite d'examen clinique : l'examen re
 # ------------------------------------------------------------
 H1("Motif d'hospitalisation")
 B("Hospitalisation pour traitement chirurgical d'un chondrosarcome conventionnel bien différencié "
-  "de bas grade (grade 1) du condyle fémoral externe du genou droit : curetage extensif avec "
-  "adjuvants locaux et cimentation, avec exérèse du trajet de biopsie, proposée en RCP le "
-  "07/09/2026.")
+  "de bas grade (grade 1) du condyle fémoral externe du genou droit : résection large en "
+  "monobloc avec reconstruction par prothèse massive modulaire du genou, avec exérèse du "
+  "trajet de biopsie, proposée en RCP le 07/09/2026.")
 B("Motif de consultation : douleurs du genou droit s'accentuant depuis environ 5 ans, bilan "
   "d'une lésion ostéolytique du condyle fémoral externe confirmée histologiquement.")
 
@@ -247,8 +247,8 @@ B("La RCP Onco-Sarcome du 07/09/2026 a demandé l'exploration des nodules mammai
   "normale). L'IRM du 24/09/2026 retrouve un processus de 47 × 48 × 39 mm avec rupture corticale "
   "externe localisée en regard du trajet de biopsie, sans skip metastasis. Le bilan "
   "pré-opératoire (biologie, sérologies, ECBU, écho-doppler) est sans anomalie. Une chirurgie "
-  "à visée carcinologique est programmée : curetage extensif adjuvé avec cimentation et exérèse "
-  "du trajet de biopsie.")
+  "à visée carcinologique est programmée : résection large en monobloc avec reconstruction par "
+  "prothèse massive modulaire du genou et exérèse du trajet de biopsie.")
 
 # ------------------------------------------------------------
 H1("Examens biologiques")
@@ -353,9 +353,8 @@ NOTE("La confrontation clinique + imagerie + histologie reste la règle d'or : l
 H1("RCP Onco-Sarcome du 07/09/2026")
 table([
     ["Champ", "Donnée"],
-    ["Participants", "Pr Benfodda / Dr Siata (chirurgie OTR) ; Dr Amouchas ; Pr Mejahed ; "
-     "Pr Belaid ; Dr Ghaffour ; Dr Laksari ; oncologie médicale : Pr Bousahba, Pr Yamouni ; "
-     "Pr Rabah ; Dr Lechar ; radiothérapie : Pr Lahmar ; Dr Kalaidji ; Dr Ait Ehdaden"],
+    ["Participants", "Équipe de chirurgie orthopédique et traumatologique (EHU d'Oran) ; "
+     "réunion pluridisciplinaire onco-sarcome"],
     ["Organe", "Fémur distal (condyle fémoral externe droit)"],
     ["Synthèse", "Radio standard 20/04/2026 : lésion ostéolytique du condyle externe ; IRM du "
      "21/04/2026 : lésion épiphyso-métaphysaire soufflante laminant la corticale sans "
@@ -377,73 +376,72 @@ bullets([
     "Lésion symptomatique et évolutive : douleurs progressives depuis ≈ 5 ans.",
     "Volume lésionnel significatif : 43–47 mm avec laminement cortical (IRM des 21/04 et 24/09/2026).",
     "Rupture corticale externe localisée en regard du trajet de biopsie (IRM du 24/09/2026) — "
-    "impose l'exérèse en monobloc du trajet.",
+    "impose une résection large en bloc (contre-indique le simple curetage).",
     "Bilan d'extension négatif (TDM TAP du 10/09/2026) ; adénofibromes mammaires bénins (16/09/2026).",
     "Bilan pré-opératoire sans anomalie (04–05/11/2026) : patiente opérable.",
-    "Indication validée en RCP Onco-Sarcome du 07/09/2026 (Pr Benfodda / Dr Siata).",
+    "Indication validée en RCP Onco-Sarcome du 07/09/2026.",
 ])
 H2("But du traitement")
 bullets([
-    "Exérèse carcinologique complète de la tumeur : prévenir la récidive locale et la "
-    "dédifférenciation (5–10 % des récidives de grade 1 se transforment).",
-    "Conserver l'articulation du genou et la fonction du membre (traitement conservateur).",
-    "Obtenir une cartographie histologique fiable (fragments + parois) et des marges saines.",
-    "Assurer une stabilité mécanique immédiate (cimentage) autorisant un appui précoce.",
-    "Éviter toute dissémination : exérèse en monobloc du trajet de biopsie, sans effraction tumorale.",
+    "Exérèse carcinologique complète en monobloc : marges saines, prévenir la récidive locale "
+    "et la dédifférenciation (5–10 % des récidives de grade 1 se transforment).",
+    "Résection large emportant le trajet de biopsie et la corticale rompue (contamination tumorale).",
+    "Reconstruction par prothèse massive modulaire du genou : stabilité immédiate et fonction du membre.",
+    "Cartographie histologique fiable : pièce de résection + prélèvements médullaires (examen extemporané).",
+    "Éviter toute dissémination : jamais d'effraction tumorale, exérèse en un seul bloc.",
 ])
 H2("Méthodes")
-B("Méthode retenue : curetage extensif adjuvé par fenêtre corticale latérale du condyle fémoral "
-  "externe, avec exérèse en monobloc du trajet de biopsie et cimentation au polyméthylméthacrylate "
-  "(PMMA).")
+B("Méthode retenue : résection large en monobloc du fémur distal, avec exérèse du trajet de "
+  "biopsie et reconstruction par prothèse massive modulaire du genou (endoprothèse fémorale "
+  "distale à charnière rotative, cimentée au polyméthylméthacrylate, PMMA).")
 bullets([
-    "Fenêtre corticale large au niveau du condyle externe, au-dessus de l'insertion du ligament "
-    "collatéral latéral.",
-    "Curetage macroscopique complet à la cuillère ; envoi histologique des fragments ; fraisage "
-    "haute vitesse de toute la cavité jusqu'à l'os sain saignant.",
-    "Adjuvants locaux : phénol 5 % sur les parois suivi d'un lavage abondant (alternative ou "
-    "complément : cryothérapie).",
-    "Cimentation au PMMA : remplissage de la cavité, effet exothermique cytotoxique local, "
-    "récidive plus facile à dépister radiologiquement.",
-    "Variante (grade 2–3, récidive, franchissement cortical étendu) : résection large en bloc ± "
-    "reconstruction par méga-prothèse modulaire du fémur distal.",
+    "Voie d'abord latérale du fémur distal ; exérèse en monobloc du trajet de biopsie (fenêtre "
+    "cutanée et corticale).",
+    "Résection en bloc selon la cartographie IRM : tumeur + condyle externe + marges osseuses "
+    "et parties molles saines.",
+    "Contrôle des marges : prélèvements médullaires proximaux et sur tranche → examen "
+    "extemporané (anatomopathologie).",
+    "Préparation du fémur restant et du tibia proximal (fraisage) ; mise en place de la "
+    "prothèse massive modulaire cimentée ; réinsertion de l'appareil extenseur.",
+    "NB : le curetage adjuvé (phénol / PMMA) est réservé aux grades 1 strictement intra-osseux "
+    "sans rupture corticale — non applicable ici (rupture corticale au trajet de biopsie).",
     "Pas de chimiothérapie ni de radiothérapie : le chondrosarcome conventionnel est résistant "
     "(recommandations NCCN et ESMO-PaedCan-EURACAN ; la chirurgie est le seul traitement efficace).",
 ])
-H2("Conduite de l'intervention (curetage extensif adjuvé)")
+H2("Conduite de l'intervention (résection en monobloc + prothèse massive)")
 bullets([
-    "1. Anesthésie générale ; décubitus dorsal ; garrot à la cuisse ; antisepsie ; champage "
-    "laissant visible le trajet de biopsie.",
-    "2. Voie d'abord latérale du fémur distal : ouverture du tractus ilio-tibial en avant du "
-    "septum intermusculaire ; protection du nerf fibulaire commun ; décollement sous-périosté "
-    "du vastus lateralis.",
-    "3. Exérèse en monobloc du trajet de biopsie avec sa fenêtre cutanée et corticale (jamais "
-    "disséqué isolément).",
-    "4. Fenêtre corticale large au condyle externe (au-dessus de l'insertion du LCL).",
-    "5. Curetage macroscopique complet à la cuillère ; fragments envoyés en histologie.",
-    "6. Fraisage haute vitesse de toutes les parois jusqu'à l'os sain saignant ; irrigation "
-    "abondante.",
-    "7. Adjuvant : phénol 5 % sur les parois (3 minutes), lavage alcoolique puis sérum abondant "
-    "(± cryothérapie).",
-    "8. Cimentation au PMMA de la cavité après séchage ; contrôle fluoroscopique.",
+    "1. AG, décubitus dorsal, garrot à la cuisse ; antisepsie ; champage laissant visible le "
+    "trajet de biopsie.",
+    "2. Voie d'abord latérale du fémur distal ; exérèse en monobloc du trajet de biopsie "
+    "(jamais disséqué isolément).",
+    "3. Exposition du fémur distal ; décollement aux marges ; protection du nerf fibulaire commun.",
+    "4. Résection large en bloc : ostéotomie fémorale sus-condylienne selon la cartographie "
+    "IRM, emportant tumeur + condyle externe + trajet de biopsie en un seul fragment.",
+    "5. Contrôle des marges : prélèvements médullaires → examen extemporané.",
+    "6. Préparation du fémur restant : fraisage du canal médullaire ; préparation du tibia "
+    "proximal (cupule).",
+    "7. Mise en place de la prothèse massive modulaire (charnière rotative), cimentée au PMMA ; "
+    "essais puis implant définitif.",
+    "8. Réinsertion / stabilisation de l'appareil extenseur ; contrôle fluoroscopique de l'axe "
+    "et de la stabilité.",
     "9. Hémostase, drainage, fermeture plan par plan.",
-    "10. Pièce (trajet + fragments) en anatomopathologie : marges et gradation définitive ; "
-    "compte rendu opératoire (opérateur, aides, instrumentiste, inventaire).",
+    "10. Pièce de résection en anatomopathologie : marges définitives et gradation ; compte "
+    "rendu opératoire (opérateur, aides, instrumentiste, inventaire).",
     "11. Suites : antalgie, prophylaxie antithrombotique, rééducation précoce, appui protégé "
     "puis complet selon contrôle radiologique ; surveillance prolongée ≥ 10 ans.",
 ])
 H2("Alternatives per-opératoires")
 bullets([
-    "Fragmentation corticale étendue ou atteinte sous-chondrale large : conversion en résection "
-    "large avec reconstruction (prothèse tumorale, allogreffe ou arthrodèse selon l'état du "
-    "cartilage et les physes).",
+    "Adaptation du niveau de résection selon l'examen extemporané ; si marge médullaire "
+    "insuffisante → résection fémorale complémentaire.",
+    "Choix de la contrainte prothétique : charnière rotative selon l'état ligamentaire ; "
+    "allogreffe composite ou arthrodèse selon les situations.",
     "Effraction articulaire per-opératoire : lavage, traitement du cartilage, décision "
     "d'arthroplastie différée.",
-    "Cavité atteignant l'os sous-chondral : ciment sous membrane + greffe sous-chondrale, "
-    "protéger l'interligne.",
 ])
-NOTE("Le choix définitif curetage / résection se consolide sur l'IRM pré-opératoire et la "
-     "topographie exacte de la rupture corticale ; la décision per-opératoire revient au "
-     "chirurgien en charge.")
+NOTE("La résection large en monobloc avec reconstruction prothétique s'appuie sur la "
+     "cartographie IRM pré-opératoire et la topographie exacte de la rupture corticale ; la "
+     "décision per-opératoire revient au chirurgien en charge.")
 
 # ------------------------------------------------------------
 H1("Suites opératoires et surveillance")
@@ -474,8 +472,8 @@ bullets([
     "Vascularisation : artère fémorale → artère poplitée → artères géniculées supérieure et "
     "inférieure latérales (chemin de l'abord latéral) ; métaphyse vascularisée par les "
     "artères nourricières et la circulation périostée.",
-    "Fenêtre corticale : à placer au-dessus de l'insertion du LCL pour préserver la stabilité "
-    "latérale et rester extra-articulaire.",
+    "Nerf fibulaire commun : à repérer et protéger lors de l'abord latéral ; insertion du LCL "
+    "et appareil extenseur : éléments de reconstruction autour de la prothèse.",
 ])
 H2("Cartilage et tumeurs cartilagineuses")
 bullets([
@@ -483,8 +481,8 @@ bullets([
     "hypersignal T2-DP et le sampling error histologique.",
     "Grading O'Neal & Ackerman sur la cellularité, les atypies et les mitoses ; la binucléation "
     "des chondrocytes est le signe d'appel.",
-    "PMMA : polymérisation exothermique (nécrose cytotoxique de surface), radiopaque, rigide : "
-    "avantages carcinologiques et mécaniques ; surveillance radiologique facilitée.",
+    "PMMA : ciment de fixation de la prothèse massive ; polymérisation exothermique, radiopaque, "
+    "rigide : stabilité mécanique immédiate et surveillance radiologique facilitée.",
 ])
 
 # ------------------------------------------------------------
@@ -497,9 +495,9 @@ table([
      "chirurgie est le seul traitement efficace (sauf formes dédifférenciées et mésenchymateuses)"],
     ["Pourquoi exciser le trajet de biopsie ?", "Il est implanté par les cellules tumorales ; "
      "l'IRM montre même une rupture corticale à ce niveau — il doit partir en monobloc"],
-    ["Pourquoi le curetage est-il acceptable ici ?", "Grade 1 (ACT) sur os long du membre : "
-     "métastase quasi nulle ; curetage extensif + adjuvants + ciment a un taux de récidive "
-     "acceptable avec conservation du genou"],
+    ["Pourquoi une résection large plutôt qu'un curetage ?", "Rupture corticale externe au "
+     "trajet de biopsie (IRM 24/09/2026) : contamination tumorale → résection en monobloc avec "
+     "marges saines ; reconstruction par prothèse massive modulaire du genou"],
     ["Quel est le facteur pronostique principal ?", "Le grade histologique, puis la qualité de "
      "la marge chirurgicale (R0 vs R1)"],
     ["Que faire devant une récidive ?", "Re-biopsie systématique (risque de dédifférenciation "
@@ -557,9 +555,9 @@ bullets([
     "Ucla E, Tomeno B, Forest M. Facteurs pronostiques des chondrosarcomes (180 cas). Rev Chir "
     "Orthop 1991;77:301-11.",
 ])
-NOTE("Les temps opératoires détaillés (fenêtre corticale, fraisage, phénol, cimentation PMMA) "
-     "viennent des connaissances orthopédiques générales et des recommandations citées ; à "
-     "confronter au protocole du service.")
+NOTE("Les temps opératoires détaillés (résection en monobloc, fraisage, prothèse massive "
+     "modulaire, cimentation PMMA) viennent des connaissances orthopédiques générales et des "
+     "recommandations citées ; à confronter au protocole du service.")
 
 # ---------- build (deux passes pour le bon nombre de pages) ----------
 import io, copy
