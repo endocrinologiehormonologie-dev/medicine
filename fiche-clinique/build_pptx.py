@@ -2,6 +2,8 @@
 """
 Présentation clinique PPTX — Chondrosarcome du condyle fémoral externe droit.
 Cas AMMOUR Farida — EHU Oran, Service de Chirurgie Orthopédique et Traumatologique.
+IMAGES PATIENT = photographies originales du dossier (Rx, IRM, TDM, anapath).
+IMAGES IA = uniquement illustrations pédagogiques de la TECHNIQUE opératoire.
 Usage : python build_pptx.py
 """
 import os
@@ -14,16 +16,19 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "assets", "pptx")
+ORIG = os.path.join(HERE, "assets", "originals")
 LOGO = os.path.join(HERE, "assets", "logo_ehu_tight.png")
 
 # ------- couleurs -------
-BLUE = RGBColor(0x1F, 0x4E, 0xA1)      # bleu EHU
+BLUE = RGBColor(0x1F, 0x4E, 0xA1)
 DARK = RGBColor(0x0D, 0x2C, 0x5C)
 LIGHT = RGBColor(0xE9, 0xF0, 0xFA)
 GREY = RGBColor(0x55, 0x5B, 0x63)
 WHITE = RGBColor(0xFF, 0xFF, 0xFF)
-ACCENT = RGBColor(0xC0, 0x39, 0x2B)    # rouge discret
+ACCENT = RGBColor(0xC0, 0x39, 0x2B)
 GREEN = RGBColor(0x1E, 0x8A, 0x5F)
+TAGBLUE = RGBColor(0x14, 0x6A, 0x2C)   # étiquette "image originale"
+TAGIA = RGBColor(0x8A, 0x4B, 0x08)     # étiquette "illustration pédagogique (IA)"
 
 SLIDE_W = Inches(13.333)
 SLIDE_H = Inches(7.5)
@@ -33,7 +38,7 @@ prs.slide_width = SLIDE_W
 prs.slide_height = SLIDE_H
 BLANK = prs.slide_layouts[6]
 
-TOTAL = 22
+TOTAL = 29
 _page = [0]
 
 # ------- helpers -------
@@ -75,8 +80,7 @@ def txt(s, x, y, w, h, text, size=18, color=DARK, bold=False, align=PP_ALIGN.LEF
     return tb
 
 def bullets(s, x, y, w, h, items, size=16, color=DARK, gap=6, bullet_color=None,
-            bold_first=False, line_spacing=1.05):
-    """items: liste de (texte, niveau) ou texte simple."""
+            line_spacing=1.05):
     tb = s.shapes.add_textbox(x, y, w, h)
     tf = tb.text_frame
     tf.word_wrap = True
@@ -98,8 +102,7 @@ def bullets(s, x, y, w, h, items, size=16, color=DARK, gap=6, bullet_color=None,
         r0.font.color.rgb = bullet_color or BLUE
         r0.font.bold = True
         r0.font.name = "Calibri"
-        # gras si "Label :" en tête
-        if bold_first and ":" in text and text.index(":") < 40:
+        if ":" in text and text.index(":") < 40:
             label, rest = text.split(":", 1)
             r1 = p.add_run(); r1.text = label + ":"
             r1.font.bold = True; r1.font.size = Pt(size); r1.font.color.rgb = DARK; r1.font.name = "Calibri"
@@ -110,7 +113,6 @@ def bullets(s, x, y, w, h, items, size=16, color=DARK, gap=6, bullet_color=None,
             r.text = text
             r.font.size = Pt(size)
             r.font.color.rgb = color
-            r.font.bold = False
             r.font.name = "Calibri"
     return tb
 
@@ -121,7 +123,7 @@ def header(s, title, kicker=None):
             size=11, color=GREY, bold=True)
         txt(s, Inches(0.55), Inches(0.52), Inches(11.5), Inches(0.75), title,
             size=30, color=DARK, bold=True)
-        bar = rect(s, Inches(0.55), Inches(1.28), Inches(1.6), Pt(3.2), BLUE)
+        rect(s, Inches(0.55), Inches(1.28), Inches(1.6), Pt(3.2), BLUE)
     else:
         txt(s, Inches(0.55), Inches(0.35), Inches(11.5), Inches(0.8), title,
             size=30, color=DARK, bold=True)
@@ -153,6 +155,16 @@ def img_fit(s, path, x, y, max_w, max_h, frame=True):
         pic.line.color.rgb = RGBColor(0xC9, 0xD4, 0xE5)
         pic.line.width = Pt(1.2)
     return pic
+
+def tag(s, x, y, label, color):
+    w = Inches(2.9) if len(label) > 24 else Inches(2.35)
+    sh = rect(s, x, y, w, Inches(0.32), color)
+    tf = sh.text_frame
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    p = tf.paragraphs[0]
+    p.alignment = PP_ALIGN.CENTER
+    r = p.add_run(); r.text = label
+    r.font.size = Pt(10.5); r.font.bold = True; r.font.color.rgb = WHITE
 
 def card(s, x, y, w, h, title, body, title_color=BLUE, fill=LIGHT, body_size=14,
          title_size=15):
@@ -242,7 +254,7 @@ txt(s, Inches(0.6), Inches(3.45), Inches(12.1), Inches(1.5),
     "CHONDROSARCOME CONVENTIONNEL DE BAS GRADE\nDU CONDYLE FÉMORAL EXTERNE DROIT",
     size=34, color=WHITE, bold=True, align=PP_ALIGN.CENTER, line_spacing=1.05)
 txt(s, Inches(0.8), Inches(5.15), Inches(11.7), Inches(0.6),
-    "Du symptôme au traitement : anamnèse · examen clinique · imagerie · anatomopathologie · conduite à tenir",
+    "Du symptôme au traitement : imagerie du patient · anatomopathologie · conduite à tenir · technique opératoire",
     size=15, color=RGBColor(0xBE, 0xD0, 0xEE), align=PP_ALIGN.CENTER)
 txt(s, Inches(0.8), Inches(6.35), Inches(11.7), Inches(0.8),
     "Patiente : Mme AMMOUR Farida, 44 ans        RCP Onco-Sarcome du 07/09/2026",
@@ -259,22 +271,27 @@ plan_l = [
     "3. Signes fonctionnels",
     "4. Examen clinique général et loco-régional",
     "5. Examens biologiques",
-    "6. Imagerie : radiographie · IRM · TDM",
+    "6. Imagerie du patient : Rx · IRM · TDM",
     "7. Anatomopathologie et grading",
+    "8. Diagnostics différentiels",
 ]
 plan_r = [
-    "8. Diagnostics différentiels",
     "9. Synthèse multidisciplinaire (RCP)",
     "10. Conduite à tenir (algorithme)",
-    "11. Traitement et principes oncologiques",
-    "12. Suites opératoires et surveillance",
-    "13. Pronostic",
-    "14. Points clés · Références",
+    "11. Biopsie : règles d'or",
+    "12. Technique opératoire pas à pas",
+    "13. Variante : résection large / prothèse",
+    "14. Suites opératoires et surveillance",
+    "15. Pronostic",
+    "16. Points clés · Références",
 ]
 rect(s, Inches(0.7), Inches(1.75), Inches(5.9), Inches(5.0), LIGHT)
-bullets(s, Inches(1.0), Inches(2.0), Inches(5.4), Inches(4.6), plan_l, size=16, gap=12)
+bullets(s, Inches(1.0), Inches(2.0), Inches(5.4), Inches(4.6), plan_l, size=15, gap=10)
 rect(s, Inches(6.85), Inches(1.75), Inches(5.9), Inches(5.0), LIGHT)
-bullets(s, Inches(7.15), Inches(2.0), Inches(5.4), Inches(4.6), plan_r, size=16, gap=12)
+bullets(s, Inches(7.15), Inches(2.0), Inches(5.4), Inches(4.6), plan_r, size=15, gap=10)
+txt(s, Inches(0.7), Inches(6.9), Inches(12), Inches(0.4),
+    "Document établi d'après le dossier réel du patient — illustrations chirurgicales générées uniquement à visée pédagogique.",
+    size=11, color=GREY)
 
 # ================================================================
 # S3 — ANAMNESE
@@ -349,7 +366,7 @@ txt(s, Inches(0.95), Inches(5.6), Inches(11.6), Inches(1.15),
     size=15, color=DARK, line_spacing=1.12)
 
 # ================================================================
-# S6 — EXAMEN CLINIQUE GENERAL
+# S6 — EXAMEN CLINIQUE
 # ================================================================
 s = add_slide()
 header(s, "Examen clinique — général et régional", "4 · Inspection · Palpation · Mobilité")
@@ -368,7 +385,7 @@ txt(s, Inches(0.95), Inches(4.5), Inches(11.6), Inches(0.4),
 bullets(s, Inches(0.95), Inches(4.95), Inches(5.9), Inches(1.9), [
     "Inspection : masse, rougeur, cicatrices de biopsie, attitudes vicieuses",
     "Palpation : masse douloureuse, température locale, pouls distaux",
-    "Balance articulaire : flexion / extension, Kraus, amplitudes",
+    "Balance articulaire : flexion / extension, amplitudes",
 ], size=12.5, gap=5)
 bullets(s, Inches(6.9), Inches(4.95), Inches(5.8), Inches(1.9), [
     "Stabilité : LCA, LCP, collatéraux (tests méniscaux)",
@@ -401,81 +418,117 @@ txt(s, Inches(0.75), Inches(6.3), Inches(12), Inches(0.8),
     size=12, color=GREY, line_spacing=1.05)
 
 # ================================================================
-# S8 — RADIO
+# S8 — RADIO (IMAGE ORIGINALE DU PATIENT)
 # ================================================================
 s = add_slide()
-header(s, "Imagerie — radiographie standard", "6 · Cliché du 20/04/2026 (genou droit en charge)")
-img_fit(s, os.path.join(ASSETS, "img_radio.jpg"), Inches(0.55), Inches(1.7), Inches(5.4), Inches(4.5))
-card(s, Inches(6.4), Inches(1.7), Inches(6.4), Inches(2.6),
+header(s, "Imagerie — radiographie standard (patient)", "6 · Cliché du 20/04/2026 — genou droit EN CHARGE")
+img_fit(s, os.path.join(ORIG, "orig_rx_genou_full.jpg"), Inches(0.45), Inches(1.62), Inches(4.35), Inches(4.75))
+img_fit(s, os.path.join(ORIG, "orig_rx_genou_zoom.jpg"), Inches(5.0), Inches(1.62), Inches(3.3), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "IMAGE ORIGINALE DU PATIENT", TAGBLUE)
+tag(s, Inches(5.0), Inches(1.62), "ZOOM CONDYLE EXTERNE", TAGBLUE)
+card(s, Inches(8.55), Inches(1.7), Inches(4.3), Inches(4.7),
+     "Lecture du cliché",
+     "• Lésion ostéolytique géographique du\n   condyle fémoral externe droit\n   (entourage au feutre sur le document)\n• Limites lisérées, matrix chondroïde\n• Corticale laminée, interligne respecté\n• Pas de calcification majeure visible\n• Cliché en charge : fonction conservée",
+     body_size=13)
+txt(s, Inches(0.45), Inches(6.5), Inches(12.4), Inches(0.5),
+    "Source : Cabinet de Traumatologie Dr YOUCEF Samir — 20/04/2026 (DX062836).",
+    size=11, color=GREY)
+
+# ================================================================
+# S9 — IRM T1 SAGITTAL (ORIGINAL)
+# ================================================================
+s = add_slide()
+header(s, "IRM — séquence T1 sagittale (patient)", "7 · 21/04/2026 — mesure de la hauteur lésionnelle")
+img_fit(s, os.path.join(ORIG, "orig_irm_t1_sag.jpg"), Inches(0.45), Inches(1.62), Inches(5.0), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "IMAGE ORIGINALE DU PATIENT", TAGBLUE)
+card(s, Inches(5.85), Inches(1.7), Inches(7.0), Inches(2.6),
      "Constatations",
-     "• Lésion ostéolytique du condyle fémoral\n   externe du genou droit\n• Nette, géographique, à limites lisérées\n• Corticale laminée mais non rompue\n   (sur le cliché initial)\n• Interligne articulaire respecté",
-     body_size=14)
-card(s, Inches(6.4), Inches(4.5), Inches(6.4), Inches(2.35),
-     "Ce qu'il faut retenir",
-     "• Lésion métaphyso-épiphysaire centrale /\n   excentrée d'un os long de l'adulte\n• Tumeur cartilagineuse en tête : chercher\n   calcifications « en anneaux », endostée >\n   5 mm, scalloping → IRM systématique",
-     body_size=14)
-
-# ================================================================
-# S9 — IRM
-# ================================================================
-s = add_slide()
-header(s, "Imagerie — IRM", "7 · 21/04/2026 puis 24/09/2026 (genou + fémur droit)")
-img_fit(s, os.path.join(ASSETS, "img_irm.jpg"), Inches(0.55), Inches(1.7), Inches(5.4), Inches(4.5))
-card(s, Inches(6.4), Inches(1.6), Inches(6.4), Inches(4.15),
-     "IRM initiale (21/04/2026)",
-     "• Lésion tissulaire ostéolytique épiphyso-métaphysaire condylienne\n   fémorale externe : 43 × 38 mm, hauteur 45,5 mm, excentrée\n• Hyposignal T1 / hypersignal T2-DP, hypersignal diffusion\n• Rehaussement périphérique et central après gadolinium\n• Lamine la corticale, arrive sous le cartilage sans le franchir\n• Pas d'œdème osseux franc, pas d'infiltration des parties molles",
+     "• Lésion tissulaire épiphyso-métaphysaire du condyle\n   fémoral externe : hyposignal T1 homogène (image)\n• Distance mesurée 3 = 45,3 mm (hauteur lésionnelle)\n• Contours polylobés, limites nettes\n• Os sous-chondral en contact, interligne respecté",
      body_size=13.5)
-card(s, Inches(6.4), Inches(5.95), Inches(6.4), Inches(1.15),
-     "IRM de contrôle (24/09/2026)",
-     "Processus 47 × 48 × 39 mm — rupture corticale externe au trajet de la biopsie, petites lyses corticales, absence de skip metastasis.",
-     body_size=12.5, title_size=14)
+card(s, Inches(5.85), Inches(4.5), Inches(7.0), Inches(1.85),
+     "Interprétation",
+     "Lésion centrale d'un os long de l'adulte en hyposignal T1 : matrix cartilagineuse à chercher — "
+     "compléter par DP FS (œdème / calcifications) et injection de gadolinium.",
+     body_size=13.5)
 
 # ================================================================
-# S10 — TDM / EXTENSION
+# S10 — IRM AXIAL DP FS (ORIGINAL)
 # ================================================================
 s = add_slide()
-header(s, "Bilan d'extension — TDM TAP", "8 · 22/04/2026 puis 10/09/2026")
-card(s, Inches(0.55), Inches(1.7), Inches(6.1), Inches(3.3),
-     "TDM thoraco-abdomino-pelvienne",
-     "• Étage thoracique : pas de nodule suspect,\n   pas d'adénopathie médiastinale\n• Étage abdomino-pelvien : foie, rate,\n   pancréas, reins, surrénales normaux\n• Pas d'ascite, pas de masse profonde\n• Absence de lésion osseuse suspecte",
-     body_size=14.5)
-card(s, Inches(6.95), Inches(1.7), Inches(5.85), Inches(3.3),
-     "Seins (incidentalome)",
-     "• Nodules mammaires bilatéraux bien limités,\n   hypoéchogènes, bilobés, non calcifiés\n• Cytologie 16/09/2026 : adénofibromes\n   bilatéraux — absence de malignité\n• → Pas d'obstacle à la chirurgie",
-     body_size=14.5)
-rect(s, Inches(0.55), Inches(5.3), Inches(12.25), Inches(1.6), LIGHT)
-rect(s, Inches(0.55), Inches(5.3), Inches(0.14), Inches(1.6), GREEN)
-txt(s, Inches(0.95), Inches(5.45), Inches(11.6), Inches(0.4), "CONCLUSION DU BILAN D'EXTENSION",
-    size=14, color=GREEN, bold=True)
-txt(s, Inches(0.95), Inches(5.85), Inches(11.6), Inches(0.95),
-    "Tumeur loco-régionale sans métastase viscérale, ganglionnaire ou osseuse — absence de skip metastasis. "
-    "Stadification locale (Enneking) : stade IB pour une lésion de grade 1.",
-    size=15, color=DARK, line_spacing=1.1)
+header(s, "IRM — coupe axiale DP Fat Sat (patient)", "8 · 21/04/2026 — mesures 43,3 × 38,1 mm")
+img_fit(s, os.path.join(ORIG, "orig_irm_axial_dpfs.jpg"), Inches(0.45), Inches(1.62), Inches(5.6), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "IMAGE ORIGINALE DU PATIENT", TAGBLUE)
+card(s, Inches(6.45), Inches(1.7), Inches(6.4), Inches(3.0),
+     "Constatations",
+     "• Lésion en hypersignal T2/DP Fat Sat — typique du\n   cartilage (matrix riche en eau)\n• Mesures : distance 1 = 43,3 mm, distance 2 = 38,1 mm\n• Lobulations internes, septas fins\n• Corticale latérale laminée mais continue\n• Pas d'œdème médullaire péri-lésionnel franc",
+     body_size=13.5)
+card(s, Inches(6.45), Inches(4.9), Inches(6.4), Inches(1.45),
+     "Pourquoi DP Fat Sat ?",
+     "Le cartilage est « brillant » en DP FS : séquence clé pour voir l'extension médullaire, les lobulations et les calcifications.",
+     body_size=13.5)
 
 # ================================================================
-# S11 — ANATOMOPATHOLOGIE
+# S11 — IRM GADO (ORIGINAL)
 # ================================================================
 s = add_slide()
-header(s, "Anatomopathologie", "9 · Biopsie du 22/06/2026 — CR du 27/06/2026 (Dr KADRI)")
-img_fit(s, os.path.join(ASSETS, "img_histologie.jpg"), Inches(0.55), Inches(1.7), Inches(5.4), Inches(4.3))
-card(s, Inches(6.4), Inches(1.65), Inches(6.4), Inches(3.1),
+header(s, "IRM — injection de gadolinium (patient)", "9 · T1 FS GADO axial — rehaussement périphérique et central")
+img_fit(s, os.path.join(ORIG, "orig_irm_gado_axial.jpg"), Inches(0.45), Inches(1.62), Inches(5.6), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "IMAGE ORIGINALE DU PATIENT", TAGBLUE)
+card(s, Inches(6.45), Inches(1.7), Inches(6.4), Inches(4.6),
+     "Constatations",
+     "• Prise de contraste périphérique (bande péri-lésionnelle)\n• Rehaussement central par endroits : septas\n   vascularisés / composante tissulaire\n• Fine bande en hyposignal T1 : rim de sclérose,\n   interrompue par endroits\n• Absence d'infiltration des parties molles juxta-\n   articulaires (sur cette coupe)\n• Critère d'agressivité : rehaussement nodulaire\n   interne — éloigne de l'enchondrome simple",
+     body_size=13.5)
+
+# ================================================================
+# S12 — IRM CONTROLE 24/09 (ORIGINAL)
+# ================================================================
+s = add_slide()
+header(s, "IRM de contrôle — 24/09/2026 (patient)", "10 · Genou + fémur droit : bilan local pré-opératoire")
+img_fit(s, os.path.join(ORIG, "orig_irm_controle_2409.jpg"), Inches(0.45), Inches(1.62), Inches(5.6), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "IMAGE ORIGINALE DU PATIENT", TAGBLUE)
+card(s, Inches(6.45), Inches(1.7), Inches(6.4), Inches(3.3),
+     "Évolution vs IRM initiale",
+     "• Processus métaphyso-épiphysaire du condyle fémoral\n   externe : 47 × 48 × 39 mm, contours nets polylobés\n• Fin liséré de sclérose, signal normal du reste du fémur\n• Amincissement des corticales inférieure et latérale\n• RUPTURE CORTICALE EXTERNE au regard du trajet de\n   biopsie + petites lyses corticales inférieures",
+     body_size=13)
+card(s, Inches(6.45), Inches(5.2), Inches(6.4), Inches(1.15),
+     "Message",
+     "La rupture corticale au trajet de biopsie oblige à réséquer le trajet en monobloc avec la lésion.",
+     body_size=13.5)
+
+# ================================================================
+# S13 — TDM TAP (ORIGINAL — COMPTE RENDU)
+# ================================================================
+s = add_slide()
+header(s, "Bilan d'extension — TDM TAP (patient)", "11 · Compte rendu CMS SOPREC — 22/04/2026 puis 10/09/2026")
+img_fit(s, os.path.join(ORIG, "orig_tdm_tap_rapport.jpg"), Inches(0.45), Inches(1.62), Inches(7.2), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "COMPTE RENDU ORIGINAL", TAGBLUE)
+card(s, Inches(8.0), Inches(1.7), Inches(4.85), Inches(4.7),
+     "Conclusion du bilan",
+     "• Pas de nodule pulmonaire suspect\n• Pas d'adénopathie médiastinale\n• Pas d'épanchement pleural\n• Foie, rate, pancréas, reins : normaux\n• Pas de lésion osseuse suspecte\n• NB : nodules mammaires bilatéraux\n   → cytologie : adénofibromes bénins\n\nBilan d'extension NÉGATIF :\ntumeur loco-régionale (stade local).",
+     body_size=13)
+
+# ================================================================
+# S14 — ANAPATH (ORIGINAL — COMPTE RENDU)
+# ================================================================
+s = add_slide()
+header(s, "Anatomopathologie (patient)", "12 · Biopsie 22/06/2026 — CR Dr KADRI Amine du 27/06/2026")
+img_fit(s, os.path.join(ORIG, "..", "..", "..", "google_drive", "IMG20261230113621.jpg"), Inches(0.45), Inches(1.62), Inches(5.9), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "COMPTE RENDU ORIGINAL", TAGBLUE)
+card(s, Inches(6.7), Inches(1.7), Inches(6.15), Inches(3.1),
      "Données histologiques",
-     "• Fragments cartilagineux bien différenciés\n   en lobules de substance chondroïde\n• Chondrocytes en logettes de tailles variées\n• Atypies nucléaires modérées avec\n   binucléation\n• Chromatine densifiée, vésiculeuse ; ≈ 5 mitoses\n   / 10 champs (×40)\n• Îlots isogéniques + résorption osseuse focale",
+     "• Fragments cartilagineux bien différenciés en lobules\n• Chondrocytes en logettes, atypies nucléaires\n   modérées avec binucléation\n• Chromatine densifiée, vésiculeuse\n• ≈ 5 mitoses / 10 champs (×40)\n• Îlots isogéniques + résorption osseuse focale",
      body_size=13.5)
-rect(s, Inches(6.4), Inches(4.95), Inches(6.4), Inches(1.9), LIGHT)
-rect(s, Inches(6.4), Inches(4.95), Inches(0.14), Inches(1.9), ACCENT)
-txt(s, Inches(6.75), Inches(5.1), Inches(5.9), Inches(0.4), "CONCLUSION ANATOMOPATHOLOGIQUE",
-    size=13.5, color=ACCENT, bold=True)
-txt(s, Inches(6.75), Inches(5.5), Inches(5.9), Inches(1.3),
-    "Aspect histologique d'un chondrosarcome conventionnel bien différencié de bas grade — tumeur grade 1 "
-    "selon la classification O'Neal & Ackerman / OMS 2020.",
-    size=14.5, color=DARK, line_spacing=1.1)
+rect(s, Inches(6.7), Inches(5.0), Inches(6.15), Inches(1.35), LIGHT)
+rect(s, Inches(6.7), Inches(5.0), Inches(0.14), Inches(1.35), ACCENT)
+txt(s, Inches(7.05), Inches(5.12), Inches(5.7), Inches(1.15),
+    "CONCLUSION : chondrosarcome conventionnel bien différencié de bas grade — grade 1 selon O'Neal & Ackerman / OMS 2020.",
+    size=14, color=DARK, line_spacing=1.1)
 
 # ================================================================
-# S12 — GRADING
+# S15 — GRADING
 # ================================================================
 s = add_slide()
-header(s, "Grading O'Neal & Ackerman — OMS 2020", "10 · Pourquoi le grade change tout")
+header(s, "Grading O'Neal & Ackerman — OMS 2020", "13 · Pourquoi le grade change tout")
 rows = [
     ["Grade", "Cellularité", "Atypies", "Mitoses", "Comportement", "Survie à 10 ans"],
     ["Grade 1 (ACT)", "Faible", "Modérées, binucléation", "Rares (≤ 2/10)", "Localement agressif, métastase exceptionnelle", "≈ 83–90 %"],
@@ -495,10 +548,10 @@ txt(s, Inches(0.98), Inches(5.18), Inches(11.5), Inches(1.65),
     size=14.5, color=DARK, line_spacing=1.12)
 
 # ================================================================
-# S13 — DIAGNOSTICS DIFF
+# S16 — DIAGNOSTICS DIFF
 # ================================================================
 s = add_slide()
-header(s, "Diagnostics différentiels", "11 · Devant une lésion lytique du condyle fémoral")
+header(s, "Diagnostics différentiels", "14 · Devant une lésion lytique du condyle fémoral")
 rows = [
     ["Lésion", "Arguments pour", "Arguments contre (notre cas)"],
     ["Enchondrome", "Calcifications en anneaux, indolore", "Douleur progressive, taille 43–47 mm, atypies histologiques"],
@@ -512,10 +565,10 @@ table(s, Inches(0.6), Inches(1.75), Inches(12.15), rows,
       [Inches(2.5), Inches(4.4), Inches(5.25)], size=12.5, row_h=0.72)
 
 # ================================================================
-# S14 — RCP
+# S17 — RCP
 # ================================================================
 s = add_slide()
-header(s, "Synthèse multidisciplinaire — RCP Onco-Sarcome", "12 · 07/09/2026 — Centre Hospitalo-Universitaire d'Oran")
+header(s, "Synthèse multidisciplinaire — RCP Onco-Sarcome", "15 · 07/09/2026 — Centre Hospitalo-Universitaire d'Oran")
 card(s, Inches(0.55), Inches(1.7), Inches(6.1), Inches(2.5),
      "Participants",
      "• Pr BENFODDA / Dr SIATA — Chirurgie OTR\n• Dr AMOUCHAS · Pr MEJAHED · Pr BELAID\n• Dr GHAFFOUR · Dr LAKSARI\n• Oncologie médicale : Pr BOUSAHBA · Pr YAMOUNI\n• Pr RABAH · Dr LECHAR · Pr LAHMAR\n• Dr KALAIDJI · Dr AIT EHDADEN",
@@ -532,14 +585,13 @@ bullets(s, Inches(0.98), Inches(5.1), Inches(11.3), Inches(1.7), [
     "Demander une mammographie et une échographie mammaire avant l'indication chirurgicale (nodules mammaires) — réalisée : adénofibromes bénins",
     "Actualiser le bilan d'extension par TDM TAP — réalisée : sans lésion secondaire",
     "Indication chirurgicale retenue après complétion du bilan",
-], size=14.5, gap=7, bold_first=False)
+], size=14.5, gap=7)
 
 # ================================================================
-# S15 — ALGORITHME
+# S18 — ALGORITHME
 # ================================================================
 s = add_slide()
-header(s, "Conduite à tenir — algorithme", "13 · Tumeur osseuse suspecte du genou")
-# niveau 1
+header(s, "Conduite à tenir — algorithme", "16 · Tumeur osseuse suspecte du genou")
 algo_box(s, Inches(0.6), Inches(1.75), Inches(4.1), Inches(0.75), "Suspicion radiologique\nlésion lytique condylienne", fill=DARK, size=13)
 arrow_down(s, Inches(2.4), Inches(2.6), Inches(0.3))
 algo_box(s, Inches(0.6), Inches(3.0), Inches(4.1), Inches(0.75), "Bilan local : Rx + IRM\n± TDM du segment", fill=BLUE, size=13)
@@ -547,7 +599,6 @@ arrow_down(s, Inches(2.4), Inches(3.85), Inches(0.3))
 algo_box(s, Inches(0.6), Inches(4.25), Inches(4.1), Inches(0.9), "Bilan d'extension\nTDM TAP + biologie\n± scintigraphie", fill=BLUE, size=13)
 arrow_down(s, Inches(2.4), Inches(5.25), Inches(0.3))
 algo_box(s, Inches(0.6), Inches(5.65), Inches(4.1), Inches(0.9), "Biopsie (trajet planifié)\n→ Anatomopathologie\n→ Grade O'Neal / OMS", fill=ACCENT, size=13)
-
 algo_box(s, Inches(5.3), Inches(3.0), Inches(3.3), Inches(0.75), "Grade 1 / ACT\n(os long du membre)", fill=GREEN, size=13)
 algo_box(s, Inches(9.2), Inches(3.0), Inches(3.55), Inches(0.75), "Grade 2–3\nou pelvis / rachis", fill=ACCENT, size=13)
 sh = s.shapes.add_shape(MSO_SHAPE.RIGHT_ARROW, Inches(4.75), Inches(3.1), Inches(0.5), Inches(0.55))
@@ -566,25 +617,72 @@ sh2 = s.shapes.add_shape(MSO_SHAPE.UP_ARROW, Inches(8.75), Inches(2.55), Inches(
 sh2.fill.solid(); sh2.fill.fore_color.rgb = GREY; sh2.line.fill.background(); sh2.shadow.inherit = False
 
 # ================================================================
-# S16 — TRAITEMENT
+# S19 — BIOPSIE : REGLES
 # ================================================================
 s = add_slide()
-header(s, "Traitement", "14 · Principes oncologiques")
-img_fit(s, os.path.join(ASSETS, "img_bloc.jpg"), Inches(0.55), Inches(1.7), Inches(5.3), Inches(4.6))
-card(s, Inches(6.25), Inches(1.65), Inches(6.55), Inches(2.3),
-     "Traitement de référence",
-     "• Chirurgie = seul traitement efficace du chondrosarcome conventionnel\n• Grade 1 (ACT) sur os long : curetage extensif\n   + adjuvants locaux ± ciment\n• Grades 2–3 : résection large à marges saines\n   (limbe carcinologique = facteur pronostique n°1)",
-     body_size=13.5)
-card(s, Inches(6.25), Inches(4.15), Inches(6.55), Inches(2.5),
-     "Chez notre patiente",
-     "• Indication chirurgicale validée en RCP (07/09/2026)\n• Bilan pré-opératoire complété (04–05/11/2026)\n• Trajet de biopsie à réséquer en monobloc\n• Coagulation (TQ·TP·TCK·INR) + groupe sanguin\n   à confirmer avant le bloc\n• Pas de chimio / radio : résistance des tumeurs\n   cartilagineuses",
-     body_size=13.5)
+header(s, "La biopsie — règles d'or", "17 · Le geste qui conditionne tout le traitement")
+card(s, Inches(0.55), Inches(1.7), Inches(6.1), Inches(4.6),
+     "Principes techniques",
+     "• Avant la biopsie : confronter clinique + imagerie\n• Incision longitudinale, dans l'axe du membre\n   (réutilisable pour la chirurgie définitive)\n• Trajet le plus court, à travers un seul compartiment\n• Fenêtre osseuse ovalaire, scellée au ciment\n• Échantillonnage multiple : zones solides,\n   pas que du cartilage mou\n• Matériel et champs dédiés (implantation tumorale)",
+     body_size=14)
+card(s, Inches(6.95), Inches(1.7), Inches(5.85), Inches(4.6),
+     "Erreurs à ne pas commettre",
+     "• Biopsie trans-patellaire ou à travers la rotule\n• Trajet postéro-latéral au milieu du nerf fibulaire\n   commun\n• Trajet qui ne sera pas dans le champ de résection\n• Biopsie d'un cap d'ostéochondrome (diagnostique\n   ET thérapeutique = exérèse)\n• Conclure « enchondrome » sans corrélér l'imagerie :\n   le cartilage est pauvre en cellules — sampling error",
+     body_size=14)
 
 # ================================================================
-# S17 — SUITES + SURVEILLANCE
+# S20 — TECHNIQUE 1 : ABORD
 # ================================================================
 s = add_slide()
-header(s, "Suites opératoires et surveillance", "15 · Après le bloc")
+header(s, "Technique opératoire — 1 · Abord et exposition", "18 · Curetage extensif du condyle fémoral externe")
+img_fit(s, os.path.join(ASSETS, "ill_abord.jpg"), Inches(0.45), Inches(1.62), Inches(5.3), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "ILLUSTRATION PÉDAGOGIQUE (IA)", TAGIA)
+card(s, Inches(6.1), Inches(1.7), Inches(6.75), Inches(4.6),
+     "Étapes de l'abord latéral",
+     "• Anesthésie générale, garrot à la cuisse, décubitus dorsal\n• Incision latérale du distal fémur, dans l'axe (aussi utilisée\n   si conversion en résection)\n• Ouverture du tractus ilio-tibial en avant du septum\n   intermusculaire ; protection du nerf fibulaire commun\n• Détachement du vastus lateralis en sous-périosté\n• Repérage du trajet de biopsie : il sera excisé en monobloc\n   avec la fenêtre corticale\n• Fenêtre corticale large au niveau du condyle externe\n   (au-dessus de l'insertion du ligament collatéral latéral)",
+     body_size=13)
+
+# ================================================================
+# S21 — TECHNIQUE 2 : CURETAGE
+# ================================================================
+s = add_slide()
+header(s, "Technique opératoire — 2 · Curetage extensif", "19 · Exérèse de la tumeur cartilagineuse")
+img_fit(s, os.path.join(ASSETS, "ill_curetage.jpg"), Inches(0.45), Inches(1.62), Inches(5.3), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "ILLUSTRATION PÉDAGOGIQUE (IA)", TAGIA)
+card(s, Inches(6.1), Inches(1.7), Inches(6.75), Inches(4.6),
+     "Étapes de l'exérèse",
+     "• Curetage macroscopique complet à la cuillère : toute\n   la tumeur cartilagineuse lobulée est retirée\n• Envoi des fragments pour histologie définitive\n• Fraisage à grande vitesse de toute la cavité :\n   décapage de l'endoste jusqu'à l'os sain saignant\n• Reprise de la corticale amincie : curetage soigneux,\n   pas de perforation\n• Irrigation abondante ; vérification visuelle de la cavité\n   (optique ± fluoroscopie)\n• Lavage : élimination des cellules tumorales résiduelles",
+     body_size=13)
+
+# ================================================================
+# S22 — TECHNIQUE 3 : ADJUVANTS + PMMA
+# ================================================================
+s = add_slide()
+header(s, "Technique opératoire — 3 · Adjuvants et cimentation", "20 · Réduire le risque de récidive locale")
+img_fit(s, os.path.join(ASSETS, "ill_ciment.jpg"), Inches(0.45), Inches(1.62), Inches(5.3), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "ILLUSTRATION PÉDAGOGIQUE (IA)", TAGIA)
+card(s, Inches(6.1), Inches(1.7), Inches(6.75), Inches(4.6),
+     "Adjuvants locaux + reconstruction",
+     "• Adjuvant chimique : phénol 5 % sur les parois, puis\n   alcool, puis lavage au sérum (nécrose de surface)\n• Alternative/complément : cryothérapie liquide (azote),\n   hydrogène peroxydé\n• Cimentation au PMMA (polyméthylméthacrylate) :\n   remplit la cavité, exothermie cytotoxique locale,\n   contrôle radiologique immédiat de la récidive\n• Greffe osseuse (allogreffe) si besoin biologique :\n   chez le sujet jeune, à distance du cartilage de croissance\n• Fermeture sur drainage ; mobilisation précoce",
+     body_size=13)
+
+# ================================================================
+# S23 — VARIANTE : RESECTION LARGE
+# ================================================================
+s = add_slide()
+header(s, "Variante — résection large et reconstruction", "21 · Si le grade monte ou si la corticale est franchie")
+img_fit(s, os.path.join(ASSETS, "ill_resection.jpg"), Inches(0.45), Inches(1.62), Inches(6.4), Inches(4.75))
+tag(s, Inches(0.45), Inches(1.62), "ILLUSTRATION PÉDAGOGIQUE (IA)", TAGIA)
+card(s, Inches(7.2), Inches(1.7), Inches(5.65), Inches(4.6),
+     "Quand et comment ?",
+     "• Grades 2–3, récidive, ou franchissement cortical\n   étendu avec masse des parties molles\n• Résection en bloc : segment distal du fémur + tumeur\n   + trajet de biopsie + parties molles sus-jacentes,\n   marges saines\n• Reconstruction : méga-prothèse modulaire du fémur\n   distal (image), allogreffe massive, ou arthrodèse\n• Réhabilitation : rééducation, appui progressif\n• Dans notre cas : rupture corticale localisée au trajet\n   de biopsie — la décision (curetage + exérèse du trajet\n   vs résegment) se prend sur l'imagerie définitive",
+     body_size=13)
+
+# ================================================================
+# S24 — SUITES + SURVEILLANCE
+# ================================================================
+s = add_slide()
+header(s, "Suites opératoires et surveillance", "22 · Après le bloc")
 card(s, Inches(0.55), Inches(1.7), Inches(6.1), Inches(2.9),
      "Suites opératoires",
      "• Antalgie · prophylaxie antithrombotique\n• Rééducation précoce du genou\n• Contrôle radiologique post-op\n• Inventaire et comptes rendus : opérateur,\n   aides, instrumentiste\n• Définition de la marge par l'anapath\n   (pièce opératoire)",
@@ -603,10 +701,10 @@ bullets(s, Inches(0.98), Inches(5.45), Inches(11.3), Inches(1.4), [
 ], size=13.5, gap=6)
 
 # ================================================================
-# S18 — PRONOSTIC
+# S25 — PRONOSTIC
 # ================================================================
 s = add_slide()
-header(s, "Pronostic", "16 · Ce que dit la littérature")
+header(s, "Pronostic", "23 · Ce que dit la littérature")
 kpi(s, Inches(0.7), Inches(1.85), Inches(2.85), Inches(1.75), "≈ 90 %", "Survie globale à 10 ans\n(grade 1 — séries modernes)", GREEN)
 kpi(s, Inches(3.75), Inches(1.85), Inches(2.85), Inches(1.75), "≈ 5 %", "Risque de métastase\ndu grade 1 sur os long", GREEN)
 kpi(s, Inches(6.8), Inches(1.85), Inches(2.85), Inches(1.75), "83–96 %", "Survie sans récidive locale\nà 5 ans selon la marge", BLUE)
@@ -623,17 +721,17 @@ bullets(s, Inches(1.08), Inches(4.6), Inches(11.2), Inches(2.1), [
 ], size=13.5, gap=5)
 
 # ================================================================
-# S19 — POINTS CLES
+# S26 — POINTS CLES
 # ================================================================
 s = add_slide()
-header(s, "Points clés à retenir", "17 · Enseignements")
+header(s, "Points clés à retenir", "24 · Enseignements")
 pts = [
-    ("Douleur progressive prolongée du genou de l'adulte = demander l'imagerie, même sans masse."),
-    ("Toute lésion lytique condylienne suspecte → Rx + IRM, puis biopsie avec trajet planifié dans le champ de résection."),
-    ("Corrélation imagerie ↔ histologie obligatoire : la biopsie du cartilage est pauvre en cellules, un « enchondrome » histologique n'exclut pas le chondrosarcome."),
-    ("Grade 1 = ACT sur os long : tumeur localement agressive, quasi jamais métastatique — stratégie adaptée (curetage extensif adjuvé)."),
-    ("Le chondrosarcome conventionnel est résistant à la chimio- et à la radiothérapie : la chirurgie est le seul levier."),
-    ("Marge carcinologique = pronostic ; toute récidive doit être re-biopsiée (risque de dédifférenciation)."),
+    "Douleur progressive prolongée du genou de l'adulte = demander l'imagerie, même sans masse.",
+    "Toute lésion lytique condylienne suspecte → Rx + IRM, puis biopsie avec trajet planifié dans le champ de résection.",
+    "Corrélation imagerie ↔ histologie obligatoire : un « enchondrome » histologique n'exclut pas le chondrosarcome.",
+    "Grade 1 = ACT sur os long : tumeur localement agressive, quasi jamais métastatique — curetage extensif adjuvé possible.",
+    "Le chondrosarcome conventionnel est résistant à la chimio- et à la radiothérapie : la chirurgie est le seul levier.",
+    "Marge carcinologique = pronostic ; toute récidive doit être re-biopsiée (risque de dédifférenciation).",
 ]
 y = Inches(1.8)
 for i, item in enumerate(pts):
@@ -647,10 +745,10 @@ for i, item in enumerate(pts):
     y += Inches(0.82)
 
 # ================================================================
-# S20 — REFERENCES
+# S27 — REFERENCES
 # ================================================================
 s = add_slide()
-header(s, "Références", "18 · Bibliographie")
+header(s, "Références", "25 · Bibliographie")
 refs = [
     "OMS — Classification of Tumours of Bone (5e éd., 2020) : ACT / chondrosarcome grade 1.",
     "O'NEAL LW, ACKERMAN LV — Chondrosarcoma grading, Cancer 1952.",
@@ -668,10 +766,10 @@ for r in refs:
     y += Inches(0.52)
 
 # ================================================================
-# S21 — DOCUMENTS
+# S28 — DOCUMENTS
 # ================================================================
 s = add_slide()
-header(s, "Documents sources du dossier", "19 · Traçabilité")
+header(s, "Documents sources du dossier", "26 · Traçabilité")
 card(s, Inches(0.55), Inches(1.7), Inches(6.1), Inches(2.7),
      "Anatomopathologie",
      "• CR histo-pathologique n° 1261.6B du 27/06/2026\n   (biopsie osseuse) — Dr KADRI Amine\n• CR n° 0863.9C du 16/09/2026 (cytologie mammaire)\n   → adénofibromes bilatéraux bénins",
@@ -690,7 +788,7 @@ card(s, Inches(6.95), Inches(4.65), Inches(5.85), Inches(2.2),
      body_size=13.5)
 
 # ================================================================
-# S22 — FIN
+# S29 — FIN
 # ================================================================
 s = add_slide()
 rect(s, 0, 0, SLIDE_W, SLIDE_H, DARK)
@@ -706,7 +804,7 @@ txt(s, Inches(1), Inches(5.35), Inches(11.3), Inches(0.6),
     "Dossier : AMMOUR Farida — Chondrosarcome grade 1 du condyle fémoral externe droit",
     size=14, color=RGBColor(0x9F, 0xB8, 0xE0), align=PP_ALIGN.CENTER)
 txt(s, Inches(1), Inches(6.35), Inches(11.3), Inches(0.5),
-    "Document médico-pédagogique établi à partir des comptes rendus du dossier patient.",
+    "Document médico-pédagogique établi à partir des documents originaux du dossier patient.",
     size=12, color=RGBColor(0x7E, 0x95, 0xBF), align=PP_ALIGN.CENTER)
 
 out = os.path.join(HERE, "..", "PRESENTATION_CHONDROSARCOME_AMMOUR_FARIDA.pptx")
