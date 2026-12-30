@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "title": "Chondrosarcome du condyle fémoral externe droit",
+    "subtitle": "Forme conventionnelle bien différenciée — Grade I (O'Neal & Ackerman / OMS 2020)",
+    "etab": "ÉTABLISSEMENT HOSPITALIER UNIVERSITAIRE D'ORAN",
+    "service": "SERVICE DE CHIRURGIE ORTHOPÉDIQUE ET TRAUMATOLOGIQUE",
+    "patient": "AMMOUR Farida — 44 ans",
+    "footer": "Fiche clinique commentée — EHU d'Oran"
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "scene": "title",
+      "title": "",
+      "bullets": [],
+      "images": ["assets/pptx/img_titre.jpg"],
+      "text": "Établissement Hospitalier Universitaire d'Oran. Service de chirurgie orthopédique et traumatologique. Dossier clinique commenté : chondrosarcome conventionnel bien différencié, grade un selon O'Neal et Ackerman, du condyle fémoral externe droit, chez une patiente de quarante-quatre ans. De l'imagerie à la stratégie thérapeutique, suivons pas à pas l'histoire complète de ce cas."
+    },
+    {
+      "id": "s02",
+      "scene": "split",
+      "title": "La patiente et le motif d'hospitalisation",
+      "chip": "01 · ANAMNÈSE",
+      "bullets": [
+        "AMMOUR Farida, 44 ans — née le 07/11/1982 (Chlef)",
+        "Sans antécédents personnels ni familiaux (RAS)",
+        "Douleurs du genou droit, progressives depuis ≈ 5 ans",
+        "Aucune déformation du membre, aucun trouble vasculo-nerveux",
+        "Adressée à l'EHU d'Oran — Pr BENFODDA / Dr SIATA"
+      ],
+      "images": ["assets/pptx/img_bloc.jpg"],
+      "text": "Madame Ammour Farida, née le sept novembre mil neuf cent quatre-vingt-deux, originaire de Chlef, sans antécédents personnels ni familiaux, est prise en charge au service de chirurgie orthopédique et traumatologique de l'Établissement Hospitalier Universitaire d'Oran, équipe du professeur Benfodda et du docteur Siata, pour des douleurs du genou droit qui s'accentuent progressivement depuis environ cinq ans, sans déformation du membre et sans aucun trouble vasculo-nerveux."
+    },
+    {
+      "id": "s03",
+      "scene": "timeline",
+      "title": "Histoire de la maladie — chronologie",
+      "chip": "02 · CHRONOLOGIE",
+      "bullets": [
+        {"d": "20/04/2026", "t": "Radiographie en charge : lésion ostéolytique du condyle externe droit"},
+        {"d": "21/04/2026", "t": "IRM : lésion de 43 × 38 mm (hauteur 45,5 mm), os sous-chondral respecté"},
+        {"d": "22/04/2026", "t": "TDM TAP normale — nodules mammaires bilatéraux à explorer"},
+        {"d": "22/06/2026", "t": "Biopsie osseuse → CR du 27/06 : grade 1 (O'Neal & Ackerman)"},
+        {"d": "07/09/2026", "t": "RCP Onco-Sarcome : bilan complémentaire puis indication chirurgicale"},
+        {"d": "10/09/2026", "t": "TDM de contrôle : absence de toute lésion secondaire"},
+        {"d": "24/09/2026", "t": "IRM : rupture corticale externe au trajet de biopsie — pas de skip metastasis"},
+        {"d": "04–05/11/2026", "t": "Bilan pré-opératoire complet : normal"}
+      ],
+      "images": ["assets/pptx/img_radio.jpg"],
+      "text": "Les douleurs évoluent de façon progressive depuis environ cinq ans. La radiographie en charge du vingt avril deux mille vingt-six révèle une lésion ostéolytique du condyle externe du genou droit. L'IRM du vingt et un avril précise une lésion de quarante-trois par trente-huit millimètres. Le scanner thoraco-abdomino-pelvien est normal, hormis des nodules mammaires bilatéraux à explorer. La biopsie du vingt-deux juin confirme le grade un."
+    },
+    {
+      "id": "s04",
+      "scene": "imaging",
+      "title": "IRM initiale — 21/04/2026",
+      "chip": "03 · IMAGERIE",
+      "bullets": [
+        "Lésion ostéolytique tissulaire épiphyso-métaphysaire du condyle fémoral externe : 43 × 38 mm (hauteur 45,5 mm)",
+        "Hyposignal T1 · hypersignal T2-DP · hypersignal en diffusion",
+        "Laminement de la corticale, os sous-chondral respecté",
+        "Absence d'infiltration des parties molles",
+        "Hypothèses : chondrosarcome à cellules claires / chondroblastome"
+      ],
+      "images": ["assets/originals/orig_irm_dpfs_sag.jpg", "assets/originals/orig_irm_axial_dpfs.jpg"],
+      "text": "L'IRM du vingt et un avril objective une lésion ostéolytique tissulaire épiphyso-métaphysaire du condyle fémoral externe, mesurant quarante-trois par trente-huit millimètres sur une hauteur de quarante-cinq millimètres et demi. Elle présente un hyposignal T-un, un hypersignal T-deux en densité protonique et un hypersignal en diffusion. La corticale est laminée, l'os sous-chondral est respecté, sans infiltration des parties molles. Ces caractéristiques évoquent un chondrosarcome à cellules claires ou un chondroblastome."
+    },
+    {
+      "id": "s05",
+      "scene": "split",
+      "title": "Histologie — la clé du diagnostic",
+      "chip": "04 · ANATOMOPATHOLOGIE",
+      "bullets": [
+        "Biopsie osseuse le 22/06/2026 — CR anapath du 27/06/2026 (N° 1261.6B)",
+        "Dr KADRI Amine — anatomopathologie (USTO)",
+        "Cartilage lobulé, atypies légères, mitoses rares",
+        "→ Chondrosarcome conventionnel bien différencié",
+        "Grade 1 — O'Neal & Ackerman / OMS 2020 (ACT)"
+      ],
+      "images": ["assets/pptx/img_histologie.jpg"],
+      "text": "La biopsie osseuse du vingt-deux juin, dont le compte rendu est rendu le vingt-sept juin par le docteur Kadri Amine, service d'anatomopathologie, conduit au diagnostic : chondrosarcome conventionnel bien différencié de bas grade, grade un selon la classification d'O'Neal et Ackerman, reprise par l'Organisation mondiale de la santé deux mille vingt. C'est la clé qui oriente toute la stratégie thérapeutique."
+    },
+    {
+      "id": "s06",
+      "scene": "imaging",
+      "title": "RCP du 07/09/2026 — bilan d'extension",
+      "chip": "05 · RCP ONCO-SARCOME",
+      "bullets": [
+        "RCP Onco-Sarcome : indication chirurgicale retenue après bilan",
+        "Mammographie + écho mammaire (16/09) : adénofibromes bénins",
+        "TDM TAP de contrôle (10/09) : aucune lésion secondaire",
+        "IRM 24/09 : 47 × 48 × 39 mm — rupture corticale externe au trajet de biopsie",
+        "Pas de skip metastasis — lésion localisée"
+      ],
+      "images": ["assets/originals/orig_irm_controle_2409.jpg", "assets/originals/orig_irm_gado_axial.jpg"],
+      "text": "En réunion de concertation pluridisciplinaire onco-sarcome du sept septembre, l'indication opératoire est retenue après complément du bilan. La mammographie et l'échographie mammaire concluent à des adénofibromes bénins. Le scanner de contrôle du dix septembre confirme l'absence de toute lésion secondaire. L'IRM du vingt-quatre septembre retrouve un processus de quarante-sept par quarante-huit par trente-neuf millimètres, avec une rupture corticale externe en regard du trajet de biopsie, sans skip metastasis."
+    },
+    {
+      "id": "s07",
+      "scene": "split",
+      "title": "Conclusion et bilan pré-opératoire",
+      "chip": "06 · CONCLUSION",
+      "bullets": [
+        "Diagnostic : chondrosarcome conventionnel grade 1 du condyle fémoral externe droit",
+        "Rupture corticale externe localisée (IRM du 24/09)",
+        "NFS, ECBU, sérologies virales, écho-doppler MI (04–05/11) : normaux",
+        "Patiente opérable — groupe sanguin à confirmer",
+        "Candidat à un traitement conservateur à visée carcinologique"
+      ],
+      "images": ["assets/originals/radio_genou.jpg"],
+      "text": "En conclusion : chondrosarcome conventionnel bien différencié de bas grade du condyle fémoral externe du genou droit, confirmé histologiquement, avec une rupture corticale externe localisée en regard du trajet de biopsie. Le bilan pré-opératoire du quatre et cinq novembre, comportant numération formule sanguine, examen cytobactériologique des urines, sérologies virales et écho-doppler des membres inférieurs, est sans anomalie : la patiente est opérable."
+    },
+    {
+      "id": "s08",
+      "scene": "split",
+      "title": "Buts du traitement",
+      "chip": "07 · STRATÉGIE",
+      "bullets": [
+        "Exérèse carcinologique complète — prévenir récidive locale et dédifférenciation (5–10 %)",
+        "Conserver l'articulation du genou et la fonction du membre",
+        "Cartographie histologique fiable et marges saines",
+        "Stabilité mécanique immédiate par cimentage → appui précoce",
+        "Zéro dissémination : exérèse en monobloc du trajet de biopsie"
+      ],
+      "images": ["assets/pptx/ill_resection.jpg"],
+      "text": "L'objectif du traitement est triple. Premièrement, une exérèse carcinologique complète, pour prévenir toute récidive locale et la dédifférenciation, observée dans cinq à dix pour cent des récidives de grade un. Deuxièmement, la conservation de l'articulation du genou et de la fonction du membre, dans le cadre d'un traitement conservateur. Troisièmement, une stabilité mécanique immédiate par le cimentage, autorisant un appui précoce, tout en évitant toute dissémination tumorale par une exérèse en monobloc du trajet de biopsie."
+    },
+    {
+      "id": "s09",
+      "scene": "steps",
+      "title": "La méthode : curetage extensif adjuvé",
+      "chip": "08 · TECHNIQUE CHIRURGICALE",
+      "bullets": [
+        "1. Voie d'abord latérale du fémur distal — protection du nerf fibulaire commun",
+        "2. Exérèse en monobloc du trajet de biopsie (cutané + cortical)",
+        "3. Fenêtre corticale large au condyle externe, au-dessus du LCL",
+        "4. Curetage à la cuillère + fraisage haute vitesse jusqu'à l'os sain saignant",
+        "5. Adjuvant local : phénol 5 % (3 min) + lavage abondant",
+        "6. Cimentation au PMMA sous contrôle fluoroscopique",
+        "Ni chimiothérapie, ni radiothérapie — résistance démontrée (NCCN / ESMO)"
+      ],
+      "images": ["assets/pptx/ill_curetage.jpg", "assets/pptx/ill_abord.jpg"],
+      "text": "La méthode retenue est le curetage extensif adjuvé. Par une voie d'abord latérale du fémur distal, avec protection du nerf fibulaire commun, le trajet de biopsie est emporté en monobloc avec sa fenêtre cutanée et corticale. Une fenêtre corticale large est réalisée au condyle externe, au-dessus de l'insertion du ligament collatéral latéral. Après curetage à la cuillère et fraisage haute vitesse jusqu'à l'os sain saignant, les parois sont adjuvées au phénol à cinq pour cent, puis la cavité est comblée au polymétacrylate de méthyle sous contrôle fluoroscopique. Ni chimiothérapie, ni radiothérapie : le chondrosarcome conventionnel y est résistant."
+    },
+    {
+      "id": "s10",
+      "scene": "split",
+      "title": "Suites opératoires et surveillance",
+      "chip": "09 · SURVEILLANCE",
+      "bullets": [
+        "PMMA : effet exothermique cytotoxique + contrôle radiologique facilité",
+        "Antalgie, prophylaxie antithrombotique, rééducation précoce",
+        "Appui protégé puis complet selon le contrôle radiologique",
+        "Surveillance prolongée ≥ 10 ans — risque de récidive : 5–10 % (grade 1)",
+        "Variante si grade 2–3 / récidive : résection large + méga-prothèse modulaire"
+      ],
+      "images": ["assets/pptx/ill_ciment.jpg"],
+      "text": "Les suites comprennent une antalgie, une prophylaxie antithrombotique, une rééducation précoce et un appui protégé puis complet selon le contrôle radiologique. Le ciment offre un effet exothermique cytotoxique local et facilite la surveillance radiologique. La surveillance est prolongée au moins dix ans, en raison du risque de récidive locale estimé à cinq à dix pour cent pour les formes de grade un. Merci pour votre attention."
+    }
+  ],
+  "endcard": {
+    "title": "Merci de votre attention",
+    "lines": ["Dossier clinique : AMMOUR Farida — 44 ans", "Chondrosarcome du condyle fémoral externe droit — Grade I (OMS 2020)", "ÉHU d'Oran — Service de chirurgie orthopédique et traumatologique"]
+  }
+}

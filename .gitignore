@@ -5,3 +5,9 @@ preview_*.png
 check_*.png
 fiche-clinique/preview_*.png
 fiche-clinique/check_*.png
+*.mp4
+fiche-clinique/chk_*.png
+fiche-clinique/video/final/test_mute.mp4
+fiche-clinique/video/final/audio_mix.wav
+fiche-clinique/video/final/parts.txt
+fiche-clinique/video/narr_*.mp3
